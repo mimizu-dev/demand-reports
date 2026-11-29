@@ -3,7 +3,7 @@
 <channel>
 <title>ニーズレーダー</title>
 <link>https://radar.mimizu-dev.com/ja/</link>
-<description>Reddit・HN・Qiita・GitHub から毎日集める「欲しいのに無い」ツール</description>
+<description>Reddit・HN・Qiita・GitHub から毎週集める「欲しいのに無い」ツール</description>
 <language>ja</language>
 <atom:link href="https://radar.mimizu-dev.com/ja/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -11,14 +11,14 @@
 <link>https://radar.mimizu-dev.com/ja/index.html</link>
 <guid isPermaLink="false">ja-needs-2026-11-29</guid>
 <pubDate>Sun, 29 Nov 2026 08:00:00 +0900</pubDate>
-<description><ol><li>Cドライブの容量整理と安全な削除アシスタント</li><li>Googleスプレッドシートで展開/折りたたみできるグループ化リスト</li><li>Obsidian 単一ファイル検索でアクセント記号を完全に無視する</li><li>医学生向け構造化疾患ノートテンプレートとワークフロー</li><li>コメント欄の「これは AI 生成だ」という非難コメントをブロックする</li></ol></description>
+<description><ol><li>Windows C ドライブ安全クリーンツール</li><li>Google Sheets で展開/折りたたみ可能なグループ</li><li>Obsidian 単一ファイル検索でアクセント記号を完全に無視する</li><li>医学生向け Obsidian 疾患ノートテンプレートとワークフロー</li><li>コメント欄の「これは AI 生成だ」という非難コメントをブロックする</li></ol></description>
 </item>
 <item>
 <title>デイリーダイジェスト — 2026-11-28</title>
 <link>https://radar.mimizu-dev.com/ja/news.html</link>
 <guid isPermaLink="false">ja-news-2026-11-28</guid>
 <pubDate>Sat, 28 Nov 2026 08:00:00 +0900</pubDate>
-<description>AIエージェントスキル生態系が爆発的に拡大、安全とコンプライアンスのリスクも同時に浮上</description>
+<description>AIコーディングツールのエコシステムが爆発的に拡大、個人開発者のツールチェーンに多くのチャンス</description>
 </item>
 <item>
 <title>ニーズレーダー — 2026-11-28</title>
