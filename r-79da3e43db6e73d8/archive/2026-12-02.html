@@ -281,7 +281,7 @@ footer .note { display: inline-block; background: var(--paper); padding: 0 12px;
   <header>
     <div class="hero">
     <h1><img src="../assets/title-needs.png" width="883" height="128" alt="Demand Radar 需求综合报告"></h1>
-    <div class="stats"><span>更新于 <b class="c-cyan">2026-12-02</b></span><span>统计最近 <b>90</b> 天</span><span><b>1851</b> 个需求</span><span><b>1939</b> 条帖子</span><span><b>7</b> 个来源</span></div>
+    <div class="stats"><span>更新于 <b class="c-cyan">2026-12-02</b></span><span>统计最近 <b>90</b> 天</span><span><b>1855</b> 个需求</span><span><b>1940</b> 条帖子</span><span><b>7</b> 个来源</span></div>
     </div>
     <nav class="tabs"><a class="on" href="../index.html">需求雷达</a><a class="" href="../news.html">资讯速递</a></nav><p class="pub">公开版 <a href="https://radar.mimizu-dev.com/en/index.html" target="_blank" rel="noopener">English</a> · <a href="https://radar.mimizu-dev.com/ja/index.html" target="_blank" rel="noopener">日本語</a></p>
   </header>
@@ -294,34 +294,34 @@ footer .note { display: inline-block; background: var(--paper); padding: 0 12px;
   <h2><img class="ico " src="../assets/star.png" width="36" height="36" alt="" aria-hidden="true">需求排行榜 · 前 50</h2>
   <div class="filters" role="group" aria-label="按实现方式筛选"><button type="button" class="on" data-kind="all">全部 50</button><button type="button" data-kind="browser_extension">浏览器扩展 10</button><button type="button" data-kind="desktop_app">本地软件 14</button><button type="button" data-kind="plugin">软件插件 18</button><button type="button" data-kind="web_tool">网页工具 5</button><button type="button" data-kind="mobile_app">手机 App 3</button></div><div class="lboard"><div class="lb-head"><span>名次</span><span>变化</span><span>需求 · 编号 · 实现方式</span><span>综合分</span><span>热度</span></div><details class="lb" data-kind="desktop_app">
 <summary><span class="no">1</span><span class="mv new">NEW</span>
-<span class="t"><b>C 盘安全清理助手</b><span class="sub"><span class="nid">C2886</span><span class="kind">本地软件</span><span class="pick"><img class="ico " src="../assets/star.png" width="18" height="18" alt="" aria-hidden="true">推荐</span></span></span>
+<span class="t"><b>寻找能有效清理 C 盘空间的小工具</b><span class="sub"><span class="nid">C2886</span><span class="kind">本地软件</span><span class="pick"><img class="ico " src="../assets/star.png" width="18" height="18" alt="" aria-hidden="true">推荐</span></span></span>
 <span class="sc"><b>7.1</b></span>
 <span class="ht"><img class="ico " src="../assets/flame.png" width="16" height="18" alt="" aria-hidden="true">1.0</span></summary>
-<div class="lb-body"><p class="lede">Windows 用户 C 盘常满，WizTree/TreeSize 只告诉你&quot;哪里大&quot;，不告诉你&quot;哪些能删、怎么安全删&quot;，手动清理既费时又怕误删系统文件。形式标注为本地软件，难度 3，付费意愿 3，综合分 7.1。</p><div class="meters"><div class="m"><img class="ico " src="../assets/star.png" width="36" height="36" alt="" aria-hidden="true"><b class="big c-cyan">7.1</b><span>综合分</span></div><div class="m"><img class="ico " src="../assets/flame.png" width="32" height="36" alt="" aria-hidden="true"><b>1.0 <span class="c-lime">NEW</span></b><span>热度</span></div><div class="m"><img class="ico " src="../assets/hammer.png" width="36" height="36" alt="" aria-hidden="true"><span class="pips amber"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span>难度</span></div><div class="m"><img class="ico " src="../assets/coin.png" width="32" height="36" alt="" aria-hidden="true"><span class="pips lime"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span>付费意愿</span></div><div class="m"><img class="ico " src="../assets/shield.png" width="36" height="36" alt="" aria-hidden="true"><b class="c-lime">无竞品</b><span>竞争</span></div><div class="m"><img class="ico " src="../assets/clock.png" width="28" height="36" alt="" aria-hidden="true"><b>14–20 天（扫描核心 5 天、规则库与安全分级 5 天、隔离与回滚 4 天、界面 4 天）</b><span>预计开发</span></div></div><div class="detail"><div class="kv"><div class="k">为什么值得做</div><div class="v">痛点高频且是刚需型（C 盘满了机器就用不了），付费意愿 3 在本批数据里属于偏高，Windows 用户基数大，单人 + AI 完全做得动。<strong>但风险很明显</strong>：竞品检查字段标的是 none，可同一行的空缺描述实际写着"该需求已有大量成熟且活跃的开源工具覆盖：空间分析 TreeSize/WizTree/Win-Top、安全清理 light-c/roomy/Cleanly"，并且原帖已被标注为"部分解决"。这意味着"磁盘分析"和"清理动作"两头都有人做了，唯一还空着的是<strong>判定与回滚</strong>（哪些能删、删了怎么还原）。如果做成又一个可视化饼图，会被免费工具直接碾死；如果做成"帮你判断 + 一键清理 + 备份回滚"，才有生存空间。另外涉及删除系统文件有误删责任，必须默认隔离而非直删。</div></div><div class="kv"><div class="k">建议形式</div><div class="v">Windows 本地小工具（Tauri 或 WinUI + Rust/Go 扫描核心），免安装绿色版，不常驻、不后台。</div></div><div class="kv"><div class="k">核心功能</div><div class="v"><ol><li>扫描 C 盘并为每个大目录打"安全等级"标签（可删 / 需确认 / 勿动），规则来自系统目录白名单 + 已知可清理项知识库</li><li>清理前把目标移入本地隔离区并生成清单，支持一键完全回滚（这是与所有免费工具拉开差距的那一步）</li><li>专项卡片：Windows 更新缓存、休眠文件、旧驱动（DriverStore）、包管理器缓存、微信/QQ 聊天缓存，每张卡显示"能省多少 MB + 风险等级 + 推荐动作"</li></ol></div></div><div class="kv"><div class="k">怎么验证</div><div class="v">回 <a target="_blank" rel="noopener" href="https://www.v2ex.com/t/1260259">v2ex:1260259</a> 原帖，贴扫描结果截图和安全等级判定依据，请楼主实际跑一遍并反馈"敢不敢点";同步发 V2EX 分享创造节点与 r/Windows10；核心验证指标是"是否有人愿意为回滚能力付费"，而不是下载量。</div></div><div class="kv"><div class="k">竞品</div><div class="v">无竞品</div></div><div class="kv"><div class="k">空缺</div><div class="v">该需求已有大量成熟且活跃的开源工具覆盖：空间分析（TreeSize、WizTree、Win-Top）、安全清理（light-c、roomy、Cleanly、Deguffer）、AI 辅助判断（pinkbin、AiCleanVolume）等方向均有现成方案，且不少项目仍在维护。普通用户可直接用 light-c 或 roomy 一键清理，进阶用户可用 Win-Top 或 quick-cleaner 做深度分析，因此新工具很难做出明显差异化，不建议再投入。</div></div></div><div class="actions"><a class="btn" href="https://www.v2ex.com/t/1260259" target="_blank" rel="noopener"><img class="ico " src="../assets/arrow.png" width="17" height="18" alt="" aria-hidden="true">原帖</a></div></div>
+<div class="lb-body"><p class="lede">Windows C 盘常被占满，用户不知道空间被什么占用，手动清理费时又怕误删系统文件；想要能判断“能不能删、怎么安全删”的工具。</p><div class="meters"><div class="m"><img class="ico " src="../assets/star.png" width="36" height="36" alt="" aria-hidden="true"><b class="big c-cyan">7.1</b><span>综合分</span></div><div class="m"><img class="ico " src="../assets/flame.png" width="32" height="36" alt="" aria-hidden="true"><b>1.0 <span class="c-lime">NEW</span></b><span>热度</span></div><div class="m"><img class="ico " src="../assets/hammer.png" width="36" height="36" alt="" aria-hidden="true"><span class="pips amber"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span>难度</span></div><div class="m"><img class="ico " src="../assets/coin.png" width="32" height="36" alt="" aria-hidden="true"><span class="pips lime"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span>付费意愿</span></div><div class="m"><img class="ico " src="../assets/shield.png" width="36" height="36" alt="" aria-hidden="true"><b class="c-lime">无竞品</b><span>竞争</span></div><div class="m"><img class="ico " src="../assets/clock.png" width="28" height="36" alt="" aria-hidden="true"><b>约 15–20 天（1 人 + AI 辅助，含备份回滚与规则校验）</b><span>预计开发</span></div></div><div class="detail"><div class="kv"><div class="k">为什么值得做</div><div class="v">综合分 7.1 最高，付费意愿 3，痛点高频且明确。风险必须写清：竞品检查虽为 none，但空缺描述同时列出 TreeSize、WizTree、Win-Top、light-c、roomy、Cleanly、De 等大量成熟活跃工具，通用扫描/可视化已很拥挤；真正空缺是“安全删除判定 + 一键清理 + 备份回滚”。如果只做又一个空间扫描器，不值得做。</div></div><div class="kv"><div class="k">建议形式</div><div class="v">Windows 本地软件，优先便携版；规则库与回滚区分离。</div></div><div class="kv"><div class="k">核心功能</div><div class="v"><ol><li>扫描常见可清理项（缓存、更新残留、旧驱动、休眠/页面文件等）并标注风险等级，而不是只展示大目录</li><li>生成“安全删除清单”，删除前把候选文件备份到可回滚区</li><li>清理记录与一键回滚，失败或误删时可恢复</li></ol></div></div><div class="kv"><div class="k">怎么验证</div><div class="v">回复 V2EX 原帖 <code>1260259</code> 说明只做“安全清理+回滚”并招募测试；在 V2EX 相关节点发测试版，找 10 个 C 盘告急用户记录实际释放空间与误删担忧。</div></div><div class="kv"><div class="k">竞品</div><div class="v">无竞品</div></div><div class="kv"><div class="k">空缺</div><div class="v">该需求已有大量成熟且活跃的开源工具覆盖：空间分析（TreeSize、WizTree、Win-Top）、安全清理（light-c、roomy、Cleanly、Deguffer）、AI 辅助判断（pinkbin、AiCleanVolume）等方向均有现成方案，且不少项目仍在维护。普通用户可直接用 light-c 或 roomy 一键清理，进阶用户可用 Win-Top 或 quick-cleaner 做深度分析，因此新工具很难做出明显差异化，不建议再投入。</div></div></div><div class="actions"><a class="btn" href="https://www.v2ex.com/t/1260259" target="_blank" rel="noopener"><img class="ico " src="../assets/arrow.png" width="17" height="18" alt="" aria-hidden="true">原帖</a></div></div>
 </details><details class="lb" data-kind="browser_extension">
 <summary><span class="no">2</span><span class="mv new">NEW</span>
-<span class="t"><b>YouTube 订阅变老式电视频道轮播扩展</b><span class="sub"><span class="nid">C3307</span><span class="kind">浏览器扩展</span><span class="pick"><img class="ico " src="../assets/star.png" width="18" height="18" alt="" aria-hidden="true">推荐</span></span></span>
+<span class="t"><b>把 YouTube 订阅变成老式电视频道随机轮播的 Chrome 扩展</b><span class="sub"><span class="nid">C3307</span><span class="kind">浏览器扩展</span><span class="pick"><img class="ico " src="../assets/star.png" width="18" height="18" alt="" aria-hidden="true">推荐</span></span></span>
 <span class="sc"><b>6.1</b></span>
 <span class="ht"><img class="ico " src="../assets/flame.png" width="16" height="18" alt="" aria-hidden="true">1.0</span></summary>
-<div class="lb-body"><p class="lede">用户面对海量订阅视频有选择困难，希望像看电视一样无脑随机播放，不用每次纠结看什么，还能顺带发现没看过的视频和新频道。形式为 Chrome 扩展，难度 2，付费意愿 2，综合分 6.1。</p><div class="meters"><div class="m"><img class="ico " src="../assets/star.png" width="36" height="36" alt="" aria-hidden="true"><b class="big c-cyan">6.1</b><span>综合分</span></div><div class="m"><img class="ico " src="../assets/flame.png" width="32" height="36" alt="" aria-hidden="true"><b>1.0 <span class="c-lime">NEW</span></b><span>热度</span></div><div class="m"><img class="ico " src="../assets/hammer.png" width="36" height="36" alt="" aria-hidden="true"><span class="pips amber"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span>难度</span></div><div class="m"><img class="ico " src="../assets/coin.png" width="32" height="36" alt="" aria-hidden="true"><span class="pips lime"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span>付费意愿</span></div><div class="m"><img class="ico " src="../assets/shield.png" width="36" height="36" alt="" aria-hidden="true"><b class="c-amber">弱竞品</b><span>竞争</span></div><div class="m"><img class="ico " src="../assets/clock.png" width="28" height="36" alt="" aria-hidden="true"><b>7–10 天</b><span>预计开发</span></div></div><div class="detail"><div class="kv"><div class="k">为什么值得做</div><div class="v">空缺很干净——YouTube 原生没有随机播放订阅的功能，现有第三方工具只做"单次随机跳转"或"单频道/播放列表洗牌"，没有一个把整个订阅做成自动连续播放、还会轮换频道的体验。难度 2 是本批里最低的几档之一，一个人一周能出可用的东西，试错成本极低。<strong>风险</strong>：付费意愿只有 2，扩展本身几乎无法直接变现，只能靠捐赠或后续做付费的"频道编排"；YouTube 前端 DOM 会变，自动化切换和自动播放可能触发浏览器自动播放策略，需要处理用户手势延续；连续自动播放也要注意平台条款。</div></div><div class="kv"><div class="k">建议形式</div><div class="v">Chrome MV3 扩展，一个内容脚本 + 一个极简浮层控制条。</div></div><div class="kv"><div class="k">核心功能</div><div class="v"><ol><li>一键从订阅列表构建"频道池"，随机挑一个频道的随机视频开播</li><li>视频结束后自动挑下一个（优先该频道未看过的、再轮换到其他频道），形成不会停的连续播放</li><li>台标式浮层：显示当前"频道名"，提供换台 / 跳过 / 暂停 / 加入收藏四个按钮</li></ol></div></div><div class="kv"><div class="k">怎么验证</div><div class="v">回 <a target="_blank" rel="noopener" href="https://www.reddit.com/r/AppIdeas/comments/1y9jrg0/">reddit:1y9jrg0</a> 原帖，先放一段 30 秒 GIF 演示"真的像电视一样一直播下去"；再发 r/youtube、r/ChromeExtensions。看安装量和次日留存——这类娱乐型扩展如果次日留存低于 25%，说明新鲜感过后就没人用了。</div></div><div class="kv"><div class="k">竞品</div><div class="v">弱竞品：<a href="https://chromewebstore.google.com/detail/random-subscriptions-vide/hganmefocpjlehlnbepnhpakifljklpp" target="_blank" rel="noopener">Random Subscriptions Video</a>、<a href="https://chromewebstore.google.com/detail/shuffle-videos-on-youtube/daankhoghadefplbbigmbjbhgklakndp" target="_blank" rel="noopener">Shuffle Videos on YouTube</a>、<a href="https://chromewebstore.google.com/detail/true-shuffle-for-youtube/lfmggpnlkkiplgphbdkaaajehepnlkni" target="_blank" rel="noopener">True Shuffle for YouTube</a></div></div><div class="kv"><div class="k">空缺</div><div class="v">现有工具多为“单次随机跳转”或“单频道/播放列表洗牌”，没有一个把整个订阅变成自动连续播放、像老电视一样无需操作就能一直看下去并轮换频道的体验；可做连续轮播、已看/未看过滤、频道权重与发现新频道等差异化。</div></div></div><div class="actions"><a class="btn" href="https://www.reddit.com/r/AppIdeas/comments/1y9jrg0/" target="_blank" rel="noopener"><img class="ico " src="../assets/arrow.png" width="17" height="18" alt="" aria-hidden="true">原帖</a></div></div>
+<div class="lb-body"><p class="lede">用户面对海量订阅视频选择困难，希望像看电视一样无脑随机连续播放，还能发现没看过的视频和新频道。</p><div class="meters"><div class="m"><img class="ico " src="../assets/star.png" width="36" height="36" alt="" aria-hidden="true"><b class="big c-cyan">6.1</b><span>综合分</span></div><div class="m"><img class="ico " src="../assets/flame.png" width="32" height="36" alt="" aria-hidden="true"><b>1.0 <span class="c-lime">NEW</span></b><span>热度</span></div><div class="m"><img class="ico " src="../assets/hammer.png" width="36" height="36" alt="" aria-hidden="true"><span class="pips amber"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span>难度</span></div><div class="m"><img class="ico " src="../assets/coin.png" width="32" height="36" alt="" aria-hidden="true"><span class="pips lime"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span>付费意愿</span></div><div class="m"><img class="ico " src="../assets/shield.png" width="36" height="36" alt="" aria-hidden="true"><b class="c-amber">弱竞品</b><span>竞争</span></div><div class="m"><img class="ico " src="../assets/clock.png" width="28" height="36" alt="" aria-hidden="true"><b>约 7–10 天</b><span>预计开发</span></div></div><div class="detail"><div class="kv"><div class="k">为什么值得做</div><div class="v">竞品检查 weak，现有工具多为单次随机跳转或单频道/播放列表洗牌，缺少“整个订阅自动连续播放、轮换频道、无需操作”的体验；空缺明确。风险是依赖 YouTube 页面/API 变化，付费意愿仅 2，适合轻量扩展而非重产品。</div></div><div class="kv"><div class="k">建议形式</div><div class="v">Chrome 扩展，尽量在页面内注入播放队列与控制条。</div></div><div class="kv"><div class="k">核心功能</div><div class="v"><ol><li>从订阅列表生成连续播放队列，支持按频道轮换</li><li>自动连播、跳过已看/不感兴趣，提供“换台”按钮</li><li>记录已看标记，避免短期重复</li></ol></div></div><div class="kv"><div class="k">怎么验证</div><div class="v">回复 reddit 原帖并发布原型安装包；在 reddit 原帖收集 10 个订阅量大的用户试用，问“是否减少选择困难、是否发现没看过的视频”。</div></div><div class="kv"><div class="k">竞品</div><div class="v">弱竞品：<a href="https://chromewebstore.google.com/detail/random-subscriptions-vide/hganmefocpjlehlnbepnhpakifljklpp" target="_blank" rel="noopener">Random Subscriptions Video</a>、<a href="https://chromewebstore.google.com/detail/shuffle-videos-on-youtube/daankhoghadefplbbigmbjbhgklakndp" target="_blank" rel="noopener">Shuffle Videos on YouTube</a>、<a href="https://chromewebstore.google.com/detail/true-shuffle-for-youtube/lfmggpnlkkiplgphbdkaaajehepnlkni" target="_blank" rel="noopener">True Shuffle for YouTube</a></div></div><div class="kv"><div class="k">空缺</div><div class="v">现有工具多为“单次随机跳转”或“单频道/播放列表洗牌”，没有一个把整个订阅变成自动连续播放、像老电视一样无需操作就能一直看下去并轮换频道的体验；可做连续轮播、已看/未看过滤、频道权重与发现新频道等差异化。</div></div></div><div class="actions"><a class="btn" href="https://www.reddit.com/r/AppIdeas/comments/1y9jrg0/" target="_blank" rel="noopener"><img class="ico " src="../assets/arrow.png" width="17" height="18" alt="" aria-hidden="true">原帖</a></div></div>
 </details><details class="lb" data-kind="browser_extension">
 <summary><span class="no">3</span><span class="mv new">NEW</span>
-<span class="t"><b>Google Sheets 可折叠分组视图</b><span class="sub"><span class="nid">C3108</span><span class="kind">浏览器扩展</span><span class="pick"><img class="ico " src="../assets/star.png" width="18" height="18" alt="" aria-hidden="true">推荐</span></span></span>
+<span class="t"><b>在 Google Sheets 中实现类似任务管理器的可展开/折叠分组下拉列表</b><span class="sub"><span class="nid">C3108</span><span class="kind">浏览器扩展</span><span class="pick"><img class="ico " src="../assets/star.png" width="18" height="18" alt="" aria-hidden="true">推荐</span></span></span>
 <span class="sc"><b>6.1</b></span>
 <span class="ht"><img class="ico " src="../assets/flame.png" width="16" height="18" alt="" aria-hidden="true">1.0</span></summary>
-<div class="lb-body"><p class="lede">用户想在表格里按类别（比如电视剧的各季）折叠展开，但 Sheets 自带的分组行一旦排序就散开；回复里只有人用公式做了一个&quot;可展开列表&quot;示例，需要自己改公式和配置。形式标为浏览器扩展，难度 3，付费意愿 2，综合分 6.1。</p><div class="meters"><div class="m"><img class="ico " src="../assets/star.png" width="36" height="36" alt="" aria-hidden="true"><b class="big c-cyan">6.1</b><span>综合分</span></div><div class="m"><img class="ico " src="../assets/flame.png" width="32" height="36" alt="" aria-hidden="true"><b>1.0 <span class="c-lime">NEW</span></b><span>热度</span></div><div class="m"><img class="ico " src="../assets/hammer.png" width="36" height="36" alt="" aria-hidden="true"><span class="pips amber"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span>难度</span></div><div class="m"><img class="ico " src="../assets/coin.png" width="32" height="36" alt="" aria-hidden="true"><span class="pips lime"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span>付费意愿</span></div><div class="m"><img class="ico " src="../assets/shield.png" width="36" height="36" alt="" aria-hidden="true"><b class="c-lime">无竞品</b><span>竞争</span></div><div class="m"><img class="ico " src="../assets/clock.png" width="28" height="36" alt="" aria-hidden="true"><b>10–14 天（其中 2–3 天专门做排序后状态恢复的技术验证）</b><span>预计开发</span></div></div><div class="detail"><div class="kv"><div class="k">为什么值得做</div><div class="v">竞品检查结果是 none，且空缺描述很具体——搜索出来的扩展全部只针对工作表标签（sheet tabs）的折叠，没有任何工具解决"表格内部按类别折叠且在排序后保持结构"。空缺明确、受众明确（做内容清单、库存、追剧表的人）。<strong>风险有两个</strong>：一是付费意愿只有 2，Sheets 用户对付费扩展的接受度低；二是技术上的硬限制——Sheets 扩展无法改变原生排序行为，也不能真正拦截 group rows，只能在侧边栏维护一套自己的分组状态再调用 hideRow/showRow，排序后的"自动跟随"必须靠自己重算，这是最大的不确定性，务必先用 spike 验证。</div></div><div class="kv"><div class="k">建议形式</div><div class="v">Google Workspace 编辑器扩展（侧边栏 Add-on），不上架市场前先用"以开发者身份测试"分发。</div></div><div class="kv"><div class="k">核心功能</div><div class="v"><ol><li>选中区域后按某一列的取值自动生成分组，侧边栏显示可折叠树，点击分组调用行隐藏/显示</li><li>折叠状态存在文档属性里，重新打开或对数据重新排序后能恢复对应关系</li><li>全部展开 / 全部折叠 + 支持两层嵌套（如"季 → 集"）</li></ol></div></div><div class="kv"><div class="k">怎么验证</div><div class="v">回 <a target="_blank" rel="noopener" href="https://www.reddit.com/r/googlesheets/comments/1y7uey5/">reddit:1y7uey5</a> 原帖征集 10 个真实表格试用；同时发 r/googlesheets 和 Google Workspace 社区。判断标准是"用户在排序之后是否还愿意继续用"，这直接决定这个产品成不成立。</div></div><div class="kv"><div class="k">竞品</div><div class="v">无竞品：<a href="https://chromewebstore.google.com/detail/sheet-folders-%E2%80%94-%E3%82%B7%E3%83%BC%E3%83%88%E3%82%92%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%81%A7/aaddnnjoomiilmfmgndnegddjpofiapb" target="_blank" rel="noopener">Sheet Folders — シートをフォルダでまとめる</a>、<a href="https://chromewebstore.google.com/detail/gsm/fkbmgpckocafjogbknadifeljlpehdkd" target="_blank" rel="noopener">GSM</a>、<a href="https://chromewebstore.google.com/detail/google-sheet-color-folder/gdflfamgabemlphammmdodagpajhfidh" target="_blank" rel="noopener">Google Sheet Color Folders</a></div></div><div class="kv"><div class="k">空缺</div><div class="v">搜索结果中的扩展全部针对工作表标签（sheet tabs）的分组折叠，没有任何工具解决表格内部按类别对行做可展开/折叠分组、且在排序后保持分组结构的问题；Google Sheets 自带分组行排序会散开，因此存在明确空缺。</div></div></div><div class="actions"><a class="btn" href="https://www.reddit.com/r/googlesheets/comments/1y7uey5/" target="_blank" rel="noopener"><img class="ico " src="../assets/arrow.png" width="17" height="18" alt="" aria-hidden="true">原帖</a></div></div>
+<div class="lb-body"><p class="lede">用户想在表格里按类别列出剧集各季，希望每季像任务管理器一样折叠展开，避免大量行撑爆表格；Google Sheets 自带分组行排序后会散开。</p><div class="meters"><div class="m"><img class="ico " src="../assets/star.png" width="36" height="36" alt="" aria-hidden="true"><b class="big c-cyan">6.1</b><span>综合分</span></div><div class="m"><img class="ico " src="../assets/flame.png" width="32" height="36" alt="" aria-hidden="true"><b>1.0 <span class="c-lime">NEW</span></b><span>热度</span></div><div class="m"><img class="ico " src="../assets/hammer.png" width="36" height="36" alt="" aria-hidden="true"><span class="pips amber"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span>难度</span></div><div class="m"><img class="ico " src="../assets/coin.png" width="32" height="36" alt="" aria-hidden="true"><span class="pips lime"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span>付费意愿</span></div><div class="m"><img class="ico " src="../assets/shield.png" width="36" height="36" alt="" aria-hidden="true"><b class="c-lime">无竞品</b><span>竞争</span></div><div class="m"><img class="ico " src="../assets/clock.png" width="28" height="36" alt="" aria-hidden="true"><b>约 10–14 天</b><span>预计开发</span></div></div><div class="detail"><div class="kv"><div class="k">为什么值得做</div><div class="v">竞品检查 none，现有扩展只针对工作表标签分组，没有解决表内按类别折叠且排序后保持分组；空缺明确。风险是 Google Sheets 扩展权限与“排序后保持分组结构”技术难度较高，付费意愿 2，需控制范围。</div></div><div class="kv"><div class="k">建议形式</div><div class="v">浏览器扩展，侧边栏/菜单操作；必要时用 Apps Script 辅助重建分组。</div></div><div class="kv"><div class="k">核心功能</div><div class="v"><ol><li>选中区域后按类别创建可展开/折叠分组</li><li>排序后重建或保持分组结构，不让分组散开</li><li>一键展开全部/折叠全部，并记住折叠状态</li></ol></div></div><div class="kv"><div class="k">怎么验证</div><div class="v">回复 reddit 原帖，附可安装扩展或演示表；在 Google Sheets 相关社区发模板，收集“排序后是否还可用”的反馈。</div></div><div class="kv"><div class="k">竞品</div><div class="v">无竞品：<a href="https://chromewebstore.google.com/detail/sheet-folders-%E2%80%94-%E3%82%B7%E3%83%BC%E3%83%88%E3%82%92%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%81%A7/aaddnnjoomiilmfmgndnegddjpofiapb" target="_blank" rel="noopener">Sheet Folders — シートをフォルダでまとめる</a>、<a href="https://chromewebstore.google.com/detail/gsm/fkbmgpckocafjogbknadifeljlpehdkd" target="_blank" rel="noopener">GSM</a>、<a href="https://chromewebstore.google.com/detail/google-sheet-color-folder/gdflfamgabemlphammmdodagpajhfidh" target="_blank" rel="noopener">Google Sheet Color Folders</a></div></div><div class="kv"><div class="k">空缺</div><div class="v">搜索结果中的扩展全部针对工作表标签（sheet tabs）的分组折叠，没有任何工具解决表格内部按类别对行做可展开/折叠分组、且在排序后保持分组结构的问题；Google Sheets 自带分组行排序会散开，因此存在明确空缺。</div></div></div><div class="actions"><a class="btn" href="https://www.reddit.com/r/googlesheets/comments/1y7uey5/" target="_blank" rel="noopener"><img class="ico " src="../assets/arrow.png" width="17" height="18" alt="" aria-hidden="true">原帖</a></div></div>
 </details><details class="lb" data-kind="plugin">
-<summary><span class="no">4</span><span class="mv down">↓3</span>
-<span class="t"><b>Obsidian 单文件查找完整忽略变音符号</b><span class="sub"><span class="nid">C1727</span><span class="kind">软件插件</span><span class="pick"><img class="ico " src="../assets/star.png" width="18" height="18" alt="" aria-hidden="true">推荐</span></span></span>
-<span class="sc"><b>6.0</b><small class="down">-0.4</small></span>
-<span class="ht"><img class="ico " src="../assets/flame.png" width="16" height="18" alt="" aria-hidden="true">1.4</span></summary>
-<div class="lb-body"><p class="lede">Obsidian 的 Ctrl+F 只对词尾部分字符忽略重音，搜 cafe 能匹配 café，但 memoire 匹配不到 mémoire，âge/château/même/forêt 同理。Obsidian 1.15+ 已在快速切换器、链接建议、命令面板和部分单文件查找中支持忽略变音符号，但单文件查找覆盖不全，全局搜索尚未支持。形式为软件插件，难度 3，付费意愿 2，综合分 6.0。</p><div class="meters"><div class="m"><img class="ico " src="../assets/star.png" width="36" height="36" alt="" aria-hidden="true"><b class="big c-cyan">6.0</b><span>综合分</span></div><div class="m"><img class="ico " src="../assets/flame.png" width="32" height="36" alt="" aria-hidden="true"><b>1.4 <span class="dim">▶</span></b><span>热度</span></div><div class="m"><img class="ico " src="../assets/hammer.png" width="36" height="36" alt="" aria-hidden="true"><span class="pips amber"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span>难度</span></div><div class="m"><img class="ico " src="../assets/coin.png" width="32" height="36" alt="" aria-hidden="true"><span class="pips lime"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span>付费意愿</span></div><div class="m"><img class="ico " src="../assets/shield.png" width="36" height="36" alt="" aria-hidden="true"><b class="c-amber">弱竞品</b><span>竞争</span></div><div class="m"><img class="ico " src="../assets/clock.png" width="28" height="36" alt="" aria-hidden="true"><b>7–10 天</b><span>预计开发</span></div></div><div class="detail"><div class="kv"><div class="k">为什么值得做</div><div class="v">竞品检查是 weak 且空缺清晰——现有插件要么只覆盖 Quick Switcher/链接建议，要么是库级搜索或小众替换工具，没有成熟插件完整接管单文件 Ctrl+F 并做到全量归一化。实现本身不复杂（NFD 归一化 + 位置映射），对德语、法语、世界语、越南语用户是每天都会撞到的痛点。<strong>风险</strong>：这是典型的"官方追赶型"需求，Obsidian 已经在逐个入口补这个能力，一旦官方把单文件查找和全局搜索补完，插件价值瞬间归零；而且热度在降（1.43，一周前 1.68），说明讨论正在冷却。要做就必须快，并且把差异化放在"可配置"上——官方给的是默认行为，你给的是开关。</div></div><div class="kv"><div class="k">建议形式</div><div class="v">Obsidian 社区插件，注册自定义搜索视图接管 Ctrl+F。</div></div><div class="kv"><div class="k">核心功能</div><div class="v"><ol><li>对查询串和候选文本同时做去变音归一化后匹配，支持多字符展开（œ→oe、ß→ss）</li><li>提供"忽略变音 / 精确区分变音"开关，以及按语言预设</li><li>结果高亮必须落回原文真实位置（归一化会改变字符长度，不能错位）</li></ol></div></div><div class="kv"><div class="k">怎么验证</div><div class="v">回 <a target="_blank" rel="noopener" href="https://forum.obsidian.md/t/improve-extend-ignore-accents-diacritics-in-single-file-search-find/121959">forum:obsidian:121959</a> 原帖（楼主和另一位跟帖者都是真实用户），同时发 Obsidian 论坛 Feature Requests、r/ObsidianMD 和 Obsidian Discord 的插件频道。观测 GitHub star 曲线和插件市场上架后的下载量。</div></div><div class="kv"><div class="k">同组帖子</div><div class="v"><ul class="sim"><li><a href="https://forum.obsidian.md/t/support-for-ignoring-arabic-diacritics-in-search/121962" target="_blank" rel="noopener">Obsidian 搜索应支持忽略阿拉伯语变音符号</a> <span class="dim">forum/obsidian</span></li></ul></div></div><div class="kv"><div class="k">竞品</div><div class="v">弱竞品：<a href="https://community.obsidian.md/plugins/busqueda-sin-tildes" target="_blank" rel="noopener">Accent Insensitive Search</a>、<a href="https://community.obsidian.md/plugins/diacritics-free-search" target="_blank" rel="noopener">Diacritics-Free Search</a>、<a href="https://community.obsidian.md/plugins/library-search" target="_blank" rel="noopener">Library Search</a></div></div><div class="kv"><div class="k">空缺</div><div class="v">现有插件要么只覆盖 Quick Switcher/链接建议，要么是库级搜索或小众替换工具，没有成熟工具完整接管 Obsidian 单文件 Ctrl+F 并做到全词忽略变音符号；Obsidian 1.15 原生只覆盖链接建议、Quick Switcher、命令面板和 Bases，单文件查找仍是空缺。</div></div></div><div class="actions"><a class="btn" href="https://forum.obsidian.md/t/improve-extend-ignore-accents-diacritics-in-single-file-search-find/121959" target="_blank" rel="noopener"><img class="ico " src="../assets/arrow.png" width="17" height="18" alt="" aria-hidden="true">原帖</a><span class="tag"><img class="ico " src="../assets/chat.png" width="18" height="16" alt="" aria-hidden="true">2 个帖子</span></div></div>
-</details><details class="lb" data-kind="plugin">
-<summary><span class="no">5</span><span class="mv new">NEW</span>
-<span class="t"><b>VS Code 聊天回复的符号悬停定义</b><span class="sub"><span class="nid">C3294</span><span class="kind">软件插件</span><span class="pick"><img class="ico " src="../assets/star.png" width="18" height="18" alt="" aria-hidden="true">推荐</span></span></span>
+<summary><span class="no">4</span><span class="mv new">NEW</span>
+<span class="t"><b>在 VS Code 聊天回复中为公式符号和术语添加悬停定义</b><span class="sub"><span class="nid">C3294</span><span class="kind">软件插件</span><span class="pick"><img class="ico " src="../assets/star.png" width="18" height="18" alt="" aria-hidden="true">推荐</span></span></span>
 <span class="sc"><b>6.0</b></span>
 <span class="ht"><img class="ico " src="../assets/flame.png" width="16" height="18" alt="" aria-hidden="true">1.0</span></summary>
-<div class="lb-body"><p class="lede">AI 聊天回复里的数学公式和符号（如 t、p、α）含义不明，读者要么记住要么回翻上下文，而每次都内联解释又会让文本臃肿。帖子里已有 Code OSS 的原型实现，但尚未合入 VS Code，也没有现成扩展提供这种悬停术语表。形式为软件插件，难度 3，付费意愿 2，综合分 6.0。</p><div class="meters"><div class="m"><img class="ico " src="../assets/star.png" width="36" height="36" alt="" aria-hidden="true"><b class="big c-cyan">6.0</b><span>综合分</span></div><div class="m"><img class="ico " src="../assets/flame.png" width="32" height="36" alt="" aria-hidden="true"><b>1.0 <span class="c-lime">NEW</span></b><span>热度</span></div><div class="m"><img class="ico " src="../assets/hammer.png" width="36" height="36" alt="" aria-hidden="true"><span class="pips amber"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span>难度</span></div><div class="m"><img class="ico " src="../assets/coin.png" width="32" height="36" alt="" aria-hidden="true"><span class="pips lime"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span>付费意愿</span></div><div class="m"><img class="ico " src="../assets/shield.png" width="36" height="36" alt="" aria-hidden="true"><b class="c-lime">无竞品</b><span>竞争</span></div><div class="m"><img class="ico " src="../assets/clock.png" width="28" height="36" alt="" aria-hidden="true"><b>8–12 天</b><span>预计开发</span></div></div><div class="detail"><div class="kv"><div class="k">为什么值得做</div><div class="v">竞品检查 none，空缺描述也确认现有工具要么只渲染公式（Vibe Latex、MathRender），要么只在终端/代码编辑器里做悬停（Terminal LaTeX Hover、CodeTeX），没有一个管聊天回复里的术语和符号。这个需求会随 AI 聊天写长文越来越多而变强。<strong>风险</strong>：这是 VS Code 官方仓库的 issue，且原型已经在 Code OSS 里跑起来了，官方随时可能直接合入核心，扩展就被架空；此外扩展能 hook 到聊天渲染层的程度受 API 限制，可能需要用 webview 或 DOM 注入这类脆弱手段；付费意愿 2，基本没有变现路径，只能当作技术影响力项目。</div></div><div class="kv"><div class="k">建议形式</div><div class="v">VS Code 扩展，工作区级术语表 + 悬停提供器。</div></div><div class="kv"><div class="k">核心功能</div><div class="v"><ol><li>在聊天回复渲染结果里识别符号与术语（LaTeX 片段与自然语言混排都要覆盖）</li><li>悬停显示"符号 + 含义 + 它在当前这条回复里的定义位置"</li><li>支持用户维护 <code>.vscode/glossary.json</code> 术语表，并能从当前对话里自动抽取候选术语让用户勾选入库</li></ol></div></div><div class="kv"><div class="k">怎么验证</div><div class="v">在 GitHub issue 下回复"我先做了个扩展顶着"，发 r/vscode 和 VS Code Marketplace，观察安装量与 issue 里是否有人主动来用；同时盯紧官方 PR 动态，一旦合并就转向"跨对话的术语记忆"这类官方不会做的方向。</div></div><div class="kv"><div class="k">竞品</div><div class="v">无竞品：<a href="https://marketplace.visualstudio.com/items?itemName=falkwiegmann.terminal-latex-hover#1" target="_blank" rel="noopener">Terminal LaTeX Hover</a>、<a href="https://marketplace.visualstudio.com/items?itemName=lihengzhuang.vibe-latex#1" target="_blank" rel="noopener">Vibe Latex</a>、<a href="https://marketplace.visualstudio.com/items?itemName=Nikkfh5.mathrender#1" target="_blank" rel="noopener">MathRender</a></div></div><div class="kv"><div class="k">空缺</div><div class="v">现有工具要么只渲染公式（Vibe Latex、MathRender），要么只在终端/代码编辑器里悬停（Terminal LaTeX Hover、CodeTeX、Python/R Math LaTeX Hover），没有一个能在 VS Code 聊天回复中自动识别数学符号和术语并给出悬停定义。自动识别符号、结合上下文生成或检索定义、避免内联臃肿，这块仍是空白。</div></div></div><div class="actions"><a class="btn" href="https://github.com/microsoft/vscode/issues/351399" target="_blank" rel="noopener"><img class="ico " src="../assets/arrow.png" width="17" height="18" alt="" aria-hidden="true">原帖</a></div></div>
+<div class="lb-body"><p class="lede">AI 聊天回复中的数学公式和符号（如 t、p、α）含义不明，读者需记忆或回翻上下文，内联解释又让文本臃肿。</p><div class="meters"><div class="m"><img class="ico " src="../assets/star.png" width="36" height="36" alt="" aria-hidden="true"><b class="big c-cyan">6.0</b><span>综合分</span></div><div class="m"><img class="ico " src="../assets/flame.png" width="32" height="36" alt="" aria-hidden="true"><b>1.0 <span class="c-lime">NEW</span></b><span>热度</span></div><div class="m"><img class="ico " src="../assets/hammer.png" width="36" height="36" alt="" aria-hidden="true"><span class="pips amber"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span>难度</span></div><div class="m"><img class="ico " src="../assets/coin.png" width="32" height="36" alt="" aria-hidden="true"><span class="pips lime"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span>付费意愿</span></div><div class="m"><img class="ico " src="../assets/shield.png" width="36" height="36" alt="" aria-hidden="true"><b class="c-lime">无竞品</b><span>竞争</span></div><div class="m"><img class="ico " src="../assets/clock.png" width="28" height="36" alt="" aria-hidden="true"><b>约 10–14 天</b><span>预计开发</span></div></div><div class="detail"><div class="kv"><div class="k">为什么值得做</div><div class="v">竞品检查 none，现有工具要么只渲染公式，要么只在终端/代码编辑器悬停，没有接管聊天回复的术语表悬停；空缺明确。风险是 VS Code 聊天 UI 扩展 API 可能受限、官方未来可能内置，付费意愿 2，适合插件而非独立产品。</div></div><div class="kv"><div class="k">建议形式</div><div class="v">VS Code 扩展，先覆盖聊天/Markdown 中的公式符号与术语。</div></div><div class="kv"><div class="k">核心功能</div><div class="v"><ol><li>解析聊天回复中的公式符号和术语，识别可悬停对象</li><li>悬停显示定义、上下文解释和来源</li><li>用户可维护术语表，支持按会话/工作区启用</li></ol></div></div><div class="kv"><div class="k">怎么验证</div><div class="v">在 GitHub issue 下回复原型分支或安装包；找数学、科研、教学用户试用，统计悬停触发次数与术语表补充需求。</div></div><div class="kv"><div class="k">竞品</div><div class="v">无竞品：<a href="https://marketplace.visualstudio.com/items?itemName=falkwiegmann.terminal-latex-hover#1" target="_blank" rel="noopener">Terminal LaTeX Hover</a>、<a href="https://marketplace.visualstudio.com/items?itemName=lihengzhuang.vibe-latex#1" target="_blank" rel="noopener">Vibe Latex</a>、<a href="https://marketplace.visualstudio.com/items?itemName=Nikkfh5.mathrender#1" target="_blank" rel="noopener">MathRender</a></div></div><div class="kv"><div class="k">空缺</div><div class="v">现有工具要么只渲染公式（Vibe Latex、MathRender），要么只在终端/代码编辑器里悬停（Terminal LaTeX Hover、CodeTeX、Python/R Math LaTeX Hover），没有一个能在 VS Code 聊天回复中自动识别数学符号和术语并给出悬停定义。自动识别符号、结合上下文生成或检索定义、避免内联臃肿，这块仍是空白。</div></div></div><div class="actions"><a class="btn" href="https://github.com/microsoft/vscode/issues/351399" target="_blank" rel="noopener"><img class="ico " src="../assets/arrow.png" width="17" height="18" alt="" aria-hidden="true">原帖</a></div></div>
+</details><details class="lb" data-kind="plugin">
+<summary><span class="no">5</span><span class="mv down">↓4</span>
+<span class="t"><b>让 Obsidian 单文件内查找完整支持忽略重音符号（变音符号</b><span class="sub"><span class="nid">C1727</span><span class="kind">软件插件</span><span class="pick"><img class="ico " src="../assets/star.png" width="18" height="18" alt="" aria-hidden="true">推荐</span></span></span>
+<span class="sc"><b>6.0</b><small class="down">-0.4</small></span>
+<span class="ht"><img class="ico " src="../assets/flame.png" width="16" height="18" alt="" aria-hidden="true">1.4</span></summary>
+<div class="lb-body"><p class="lede">Obsidian 的 Ctrl+F 单文件查找只对部分词尾字符忽略重音，cafe 能匹配 café，但 memoire 匹配不到 mémoire，age/chateau/meme/foret 也匹配不到 âge/château/même/forêt。</p><div class="meters"><div class="m"><img class="ico " src="../assets/star.png" width="36" height="36" alt="" aria-hidden="true"><b class="big c-cyan">6.0</b><span>综合分</span></div><div class="m"><img class="ico " src="../assets/flame.png" width="32" height="36" alt="" aria-hidden="true"><b>1.4 <span class="dim">▶</span></b><span>热度</span></div><div class="m"><img class="ico " src="../assets/hammer.png" width="36" height="36" alt="" aria-hidden="true"><span class="pips amber"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span>难度</span></div><div class="m"><img class="ico " src="../assets/coin.png" width="32" height="36" alt="" aria-hidden="true"><span class="pips lime"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span>付费意愿</span></div><div class="m"><img class="ico " src="../assets/shield.png" width="36" height="36" alt="" aria-hidden="true"><b class="c-amber">弱竞品</b><span>竞争</span></div><div class="m"><img class="ico " src="../assets/clock.png" width="28" height="36" alt="" aria-hidden="true"><b>约 7–10 天</b><span>预计开发</span></div></div><div class="detail"><div class="kv"><div class="k">为什么值得做</div><div class="v">竞品检查 weak，现有插件只覆盖 Quick Switcher/链接建议或库级搜索，没有完整接管单文件 Ctrl+F 并做全量变音折叠；空缺明确。风险是 Obsidian 1.15+ 已在部分查找中支持忽略变音符号，官方可能继续补齐；插件接管 Ctrl+F 易受核心更新影响，付费意愿 2。</div></div><div class="kv"><div class="k">建议形式</div><div class="v">Obsidian 插件，优先接管单文件查找，再考虑全局搜索增强。</div></div><div class="kv"><div class="k">核心功能</div><div class="v"><ol><li>单文件查找完整 Unicode 变音折叠，<code>memoire</code> 可命中 <code>mémoire</code>，<code>age</code> 可命中 <code>âge</code></li><li>保持高亮、上一个/下一个结果导航</li><li>提供开关：忽略变音符号、精确匹配优先</li></ol></div></div><div class="kv"><div class="k">怎么验证</div><div class="v">回复 Obsidian 论坛原帖 <code>121959</code> 并发布测试插件；用 <code>cafe/café</code>、<code>memoire/mémoire</code>、<code>chateau/château</code> 等用例收集反馈。</div></div><div class="kv"><div class="k">同组帖子</div><div class="v"><ul class="sim"><li><a href="https://forum.obsidian.md/t/support-for-ignoring-arabic-diacritics-in-search/121962" target="_blank" rel="noopener">Obsidian 搜索应支持忽略阿拉伯语变音符号</a> <span class="dim">forum/obsidian</span></li></ul></div></div><div class="kv"><div class="k">竞品</div><div class="v">弱竞品：<a href="https://community.obsidian.md/plugins/busqueda-sin-tildes" target="_blank" rel="noopener">Accent Insensitive Search</a>、<a href="https://community.obsidian.md/plugins/diacritics-free-search" target="_blank" rel="noopener">Diacritics-Free Search</a>、<a href="https://community.obsidian.md/plugins/library-search" target="_blank" rel="noopener">Library Search</a></div></div><div class="kv"><div class="k">空缺</div><div class="v">现有插件要么只覆盖 Quick Switcher/链接建议，要么是库级搜索或小众替换工具，没有成熟工具完整接管 Obsidian 单文件 Ctrl+F 并做到全词忽略变音符号；Obsidian 1.15 原生只覆盖链接建议、Quick Switcher、命令面板和 Bases，单文件查找仍是空缺。</div></div></div><div class="actions"><a class="btn" href="https://forum.obsidian.md/t/improve-extend-ignore-accents-diacritics-in-single-file-search-find/121959" target="_blank" rel="noopener"><img class="ico " src="../assets/arrow.png" width="17" height="18" alt="" aria-hidden="true">原帖</a><span class="tag"><img class="ico " src="../assets/chat.png" width="18" height="16" alt="" aria-hidden="true">2 个帖子</span></div></div>
 </details><details class="lb" data-kind="plugin">
 <summary><span class="no">6</span><span class="mv new">NEW</span>
 <span class="t"><b>Obsidian Bases 卡片视图按封面图主色调排序/分组</b><span class="sub"><span class="nid">C3304</span><span class="kind">软件插件</span></span></span>
@@ -599,468 +599,91 @@ footer .note { display: inline-block; background: var(--paper); padding: 0 12px;
 <thead>
 <tr>
 <th>主题</th>
-<th>需求数</th>
+<th style="text-align: right;">需求数</th>
 <th>涉及平台</th>
-<th>代表需求（ID）</th>
+<th>代表需求（写 ID）</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>笔记与编辑器插件增强</td>
-<td>54</td>
-<td>Obsidian 论坛 / reddit、Joplin 论坛、GitHub（microsoft/vscode）、Inkdrop 论坛、Qiita</td>
-<td><a class="chip" href="https://forum.obsidian.md/t/improve-extend-ignore-accents-diacritics-in-single-file-search-find/121959" target="_blank" rel="noopener">forum:obsidian:121959</a>、<a class="chip" href="https://discourse.joplinapp.org/t/improve-behavior-of-markdown-editor-formatting-commands-when-selections-contain-mixed-formatting/51760" target="_blank" rel="noopener">forum:joplin:51760</a>、<a class="chip" href="https://github.com/microsoft/vscode/issues/351399" target="_blank" rel="noopener">gh:microsoft/vscode#351399</a>、<a class="chip" href="https://forum.inkdrop.app/t/option-to-collapse-code-blocks/5614" target="_blank" rel="noopener">forum:inkdrop:5614</a>、<a class="chip" href="https://qiita.com/masagl07s/items/93222ccb20f3e43117fb" target="_blank" rel="noopener">qiita:93222ccb20f3e43117fb</a></td>
+<td>笔记与知识管理插件/体验改进</td>
+<td style="text-align: right;">41</td>
+<td>forum（Obsidian/Joplin/Inkdrop）、reddit</td>
+<td><a class="chip" href="https://forum.obsidian.md/t/improve-extend-ignore-accents-diacritics-in-single-file-search-find/121959" target="_blank" rel="noopener">forum:obsidian:121959</a>、<a class="chip" href="https://www.reddit.com/r/ObsidianMD/comments/1y6w4ac/" target="_blank" rel="noopener">reddit:1y6w4ac</a>、<a class="chip" href="https://discourse.joplinapp.org/t/improve-behavior-of-markdown-editor-formatting-commands-when-selections-contain-mixed-formatting/51760" target="_blank" rel="noopener">forum:joplin:51760</a>、<a class="chip" href="https://www.reddit.com/r/ObsidianMD/comments/1y2b4wa/" target="_blank" rel="noopener">reddit:1y2b4wa</a></td>
 </tr>
 <tr>
-<td>系统与桌面效率工具</td>
-<td>23</td>
-<td>v2ex、reddit、GitHub（PowerToys / Flameshot）、forum.appinn、Qiita</td>
-<td><a class="chip" href="https://www.v2ex.com/t/1260259" target="_blank" rel="noopener">v2ex:1260259</a>、<a class="chip" href="https://github.com/microsoft/PowerToys/issues/52387" target="_blank" rel="noopener">gh:microsoft/PowerToys#52387</a>、<a class="chip" href="https://www.reddit.com/r/software/comments/1y8p888/" target="_blank" rel="noopener">reddit:1y8p888</a>、<a class="chip" href="https://qiita.com/Kushakonmaster/items/7cc87ee688f5d8060f4c" target="_blank" rel="noopener">qiita:7cc87ee688f5d8060f4c</a>、<a class="chip" href="https://github.com/flameshot-org/flameshot/issues/4894" target="_blank" rel="noopener">gh:flameshot-org/flameshot#4894</a></td>
+<td>浏览器与网页体验</td>
+<td style="text-align: right;">23</td>
+<td>reddit、hn、v2ex</td>
+<td><a class="chip" href="https://www.reddit.com/r/AppIdeas/comments/1y9jrg0/" target="_blank" rel="noopener">reddit:1y9jrg0</a>、<a class="chip" href="https://www.reddit.com/r/browsers/comments/1wcx47y/" target="_blank" rel="noopener">reddit:1wcx47y</a>、<a class="chip" href="https://news.ycombinator.com/item?id=48418942" target="_blank" rel="noopener">hn:48418942</a>、<a class="chip" href="https://www.reddit.com/r/chrome/comments/1xov2rh/" target="_blank" rel="noopener">reddit:1xov2rh</a></td>
 </tr>
 <tr>
-<td>浏览器扩展与网页体验</td>
-<td>21</td>
-<td>reddit、Hacker News、v2ex</td>
-<td><a class="chip" href="https://www.reddit.com/r/AppIdeas/comments/1y9jrg0/" target="_blank" rel="noopener">reddit:1y9jrg0</a>、<a class="chip" href="https://www.reddit.com/r/chrome/comments/1xqaqhb/" target="_blank" rel="noopener">reddit:1xqaqhb</a>、<a class="chip" href="https://news.ycombinator.com/item?id=48418942" target="_blank" rel="noopener">hn:48418942</a>、<a class="chip" href="https://www.reddit.com/r/browsers/comments/1x6mt90/" target="_blank" rel="noopener">reddit:1x6mt90</a>、<a class="chip" href="https://www.v2ex.com/t/1259451" target="_blank" rel="noopener">v2ex:1259451</a></td>
+<td>桌面系统与本地工具</td>
+<td style="text-align: right;">19</td>
+<td>v2ex、gh、reddit、forum、appinn</td>
+<td><a class="chip" href="https://www.v2ex.com/t/1260259" target="_blank" rel="noopener">v2ex:1260259</a>、<a class="chip" href="https://github.com/microsoft/PowerToys/issues/52387" target="_blank" rel="noopener">gh:microsoft/PowerToys#52387</a>、<a class="chip" href="https://meta.appinn.net/t/topic/97384" target="_blank" rel="noopener">forum:appinn:97384</a>、<a class="chip" href="https://www.reddit.com/r/macapps/comments/1xrbyal/" target="_blank" rel="noopener">reddit:1xrbyal</a></td>
 </tr>
 <tr>
-<td>表格与办公文档处理</td>
-<td>18</td>
-<td>reddit、Qiita、forum.appinn</td>
-<td><a class="chip" href="https://www.reddit.com/r/googlesheets/comments/1y7uey5/" target="_blank" rel="noopener">reddit:1y7uey5</a>、<a class="chip" href="https://qiita.com/shu15511551/items/1bd62fdb86fa7c2a17db" target="_blank" rel="noopener">qiita:1bd62fdb86fa7c2a17db</a>、<a class="chip" href="https://www.reddit.com/r/googlesheets/comments/1xupwif/" target="_blank" rel="noopener">reddit:1xupwif</a>、<a class="chip" href="https://meta.appinn.net/t/topic/97149" target="_blank" rel="noopener">forum:appinn:97149</a>、<a class="chip" href="https://www.reddit.com/r/excel/comments/1xnfpsl/" target="_blank" rel="noopener">reddit:1xnfpsl</a></td>
+<td>表格、办公文档与数据整理</td>
+<td style="text-align: right;">18</td>
+<td>reddit、forum、qiita、appinn</td>
+<td><a class="chip" href="https://www.reddit.com/r/googlesheets/comments/1y7uey5/" target="_blank" rel="noopener">reddit:1y7uey5</a>、<a class="chip" href="https://qiita.com/shu15511551/items/1bd62fdb86fa7c2a17db" target="_blank" rel="noopener">qiita:1bd62fdb86fa7c2a17db</a>、<a class="chip" href="https://www.reddit.com/r/googlesheets/comments/1xupwif/" target="_blank" rel="noopener">reddit:1xupwif</a>、<a class="chip" href="https://meta.appinn.net/t/topic/97149" target="_blank" rel="noopener">forum:appinn:97149</a></td>
 </tr>
 <tr>
-<td>待办、生活与小微业务</td>
-<td>10</td>
-<td>forum.appinn、reddit、v2ex</td>
-<td><a class="chip" href="https://meta.appinn.net/t/topic/96362" target="_blank" rel="noopener">forum:appinn:96362</a>、<a class="chip" href="https://www.reddit.com/r/productivity/comments/1xwf226/" target="_blank" rel="noopener">reddit:1xwf226</a>、<a class="chip" href="https://www.reddit.com/r/AppIdeas/comments/1y7jb1w/" target="_blank" rel="noopener">reddit:1y7jb1w</a>、<a class="chip" href="https://www.v2ex.com/t/1258661" target="_blank" rel="noopener">v2ex:1258661</a>、<a class="chip" href="https://www.v2ex.com/t/1259451" target="_blank" rel="noopener">v2ex:1259451</a></td>
+<td>移动端、跨设备同步与数据迁移</td>
+<td style="text-align: right;">13</td>
+<td>reddit、forum、se</td>
+<td><a class="chip" href="https://www.reddit.com/r/chrome/comments/1y60p38/" target="_blank" rel="noopener">reddit:1y60p38</a>、<a class="chip" href="https://forum.obsidian.md/t/make-notes-searchable-from-android-system-search-samsung-finder-pixel-launcher-etc/121693" target="_blank" rel="noopener">forum:obsidian:121693</a>、<a class="chip" href="https://www.reddit.com/r/browsers/comments/1xzrryr/" target="_blank" rel="noopener">reddit:1xzrryr</a>、<a class="chip" href="https://softwarerecs.stackexchange.com/questions/95812/how-to-transfer-photos-from-icloud-photos-to-google-drive" target="_blank" rel="noopener">se:softwarerecs:95812</a></td>
 </tr>
 <tr>
-<td>照片与媒体管理</td>
-<td>9</td>
-<td>reddit、v2ex、StackExchange</td>
-<td><a class="chip" href="https://www.reddit.com/r/macapps/comments/1xhwqwp/" target="_blank" rel="noopener">reddit:1xhwqwp</a>、<a class="chip" href="https://softwarerecs.stackexchange.com/questions/95812/how-to-transfer-photos-from-icloud-photos-to-google-drive" target="_blank" rel="noopener">se:softwarerecs:95812</a>、<a class="chip" href="https://www.v2ex.com/t/1260319" target="_blank" rel="noopener">v2ex:1260319</a>、<a class="chip" href="https://www.reddit.com/r/SomebodyMakeThis/comments/1y1cxl5/" target="_blank" rel="noopener">reddit:1y1cxl5</a></td>
+<td>开发者工具与开发环境</td>
+<td style="text-align: right;">12</td>
+<td>gh、se、qiita、reddit</td>
+<td><a class="chip" href="https://github.com/microsoft/vscode/issues/351399" target="_blank" rel="noopener">gh:microsoft/vscode#351399</a>、<a class="chip" href="https://github.com/microsoft/vscode/issues/349192" target="_blank" rel="noopener">gh:microsoft/vscode#349192</a>、<a class="chip" href="https://softwarerecs.stackexchange.com/questions/95836/how-do-i-give-my-hermes-agents-permanent-memory-institutional-knowledge-and-in" target="_blank" rel="noopener">se:softwarerecs:95836</a>、<a class="chip" href="https://qiita.com/masagl07s/items/93222ccb20f3e43117fb" target="_blank" rel="noopener">qiita:93222ccb20f3e43117fb</a></td>
 </tr>
 <tr>
-<td>开发者与运维工具</td>
-<td>9</td>
-<td>StackExchange、Hacker News、reddit、v2ex</td>
-<td><a class="chip" href="https://softwarerecs.stackexchange.com/questions/95785/%d0%9a%d0%b0%d0%ba-%d1%81%d0%b4%d0%b5%d0%bb%d0%b0%d1%82%d1%8c-%d0%b8%d0%b7%d0%be%d0%bb%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d0%be%d0%b5-%d0%be%d0%ba%d1%80%d1%83%d0%b6%d0%b5%d0%bd%d0%b8%d0%b5-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b0%d0%b7%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b8-%d0%bd%d0%b0-c" target="_blank" rel="noopener">se:softwarerecs:95785</a>、<a class="chip" href="https://news.ycombinator.com/item?id=50427769" target="_blank" rel="noopener">hn:50427769</a>、<a class="chip" href="https://www.reddit.com/r/chrome_extensions/comments/1y60tkf/" target="_blank" rel="noopener">reddit:1y60tkf</a>、<a class="chip" href="https://news.ycombinator.com/item?id=50549240" target="_blank" rel="noopener">hn:50549240</a></td>
+<td>媒体、照片、视频与内容图册</td>
+<td style="text-align: right;">9</td>
+<td>reddit、hn</td>
+<td><a class="chip" href="https://www.reddit.com/r/SomebodyMakeThis/comments/1y1cxl5/" target="_blank" rel="noopener">reddit:1y1cxl5</a>、<a class="chip" href="https://www.reddit.com/r/macapps/comments/1xhwqwp/" target="_blank" rel="noopener">reddit:1xhwqwp</a>、<a class="chip" href="https://www.reddit.com/r/macapps/comments/1y03mz1/" target="_blank" rel="noopener">reddit:1y03mz1</a>、<a class="chip" href="https://news.ycombinator.com/item?id=50407616" target="_blank" rel="noopener">hn:50407616</a></td>
 </tr>
 <tr>
-<td>移动端 App 与安卓集成</td>
-<td>5</td>
-<td>forum.appinn、reddit、Hacker News、v2ex</td>
-<td><a class="chip" href="https://meta.appinn.net/t/topic/96240" target="_blank" rel="noopener">forum:appinn:96240</a>、<a class="chip" href="https://www.reddit.com/r/productivity/comments/1xedimn/" target="_blank" rel="noopener">reddit:1xedimn</a>、<a class="chip" href="https://www.reddit.com/r/browsers/comments/1y92549/" target="_blank" rel="noopener">reddit:1y92549</a>、<a class="chip" href="https://news.ycombinator.com/item?id=50675467" target="_blank" rel="noopener">hn:50675467</a></td>
+<td>任务、待办、个人效率与生活服务</td>
+<td style="text-align: right;">9</td>
+<td>forum、reddit、v2ex</td>
+<td><a class="chip" href="https://meta.appinn.net/t/topic/96362" target="_blank" rel="noopener">forum:appinn:96362</a>、<a class="chip" href="https://www.reddit.com/r/productivity/comments/1xwf226/" target="_blank" rel="noopener">reddit:1xwf226</a>、<a class="chip" href="https://www.reddit.com/r/AppIdeas/comments/1y7jb1w/" target="_blank" rel="noopener">reddit:1y7jb1w</a>、<a class="chip" href="https://www.v2ex.com/t/1259451" target="_blank" rel="noopener">v2ex:1259451</a></td>
+</tr>
+<tr>
+<td>安全、隐私与商业/平台工具</td>
+<td style="text-align: right;">6</td>
+<td>reddit、hn、se</td>
+<td><a class="chip" href="https://www.reddit.com/r/chrome_extensions/comments/1y60tkf/" target="_blank" rel="noopener">reddit:1y60tkf</a>、<a class="chip" href="https://news.ycombinator.com/item?id=50427769" target="_blank" rel="noopener">hn:50427769</a>、<a class="chip" href="https://softwarerecs.stackexchange.com/questions/95777/does-any-software-provide-a-graphical-interface-to-sign-text-with-an-ssh-key" target="_blank" rel="noopener">se:softwarerecs:95777</a>、<a class="chip" href="https://news.ycombinator.com/item?id=50622142" target="_blank" rel="noopener">hn:50622142</a></td>
 </tr>
 </tbody>
 </table></div>
-<p>两点说明：一是 Obsidian 单独贡献了 35 条、Joplin 9 条、VS Code 8 条，同一宿主内高度重复（例如 Smart Lists 的移动行问题在 <a class="chip" href="https://forum.obsidian.md/t/separate-new-move-line-up-down-logic-from-smart-lists-setting/121647" target="_blank" rel="noopener">forum:obsidian:121647</a>、<a class="chip" href="https://forum.obsidian.md/t/suggestions-on-how-smart-list-actions-commands-should-work-move-line-up-down-indent-unindent/121691" target="_blank" rel="noopener">forum:obsidian:121691</a>、<a class="chip" href="https://forum.obsidian.md/t/move-line-up-down-should-respect-list-structure-and-empty-line-groups/121617" target="_blank" rel="noopener">forum:obsidian:121617</a> 三帖反复出现），实际可做的独立产品远少于条数；二是 PowerToys 的 8 条全是 <code>microsoft/PowerToys</code> 仓库 issue，本质是"官方边缘功能缺失"，不是独立产品机会。</p>
 </div></details><details class="fold"><summary>跨平台共同需求</summary><div class="detail">
-<p><strong>1. 表格软件的官方行为不可改，需要外挂一层</strong>
-英文侧集中在 Google Sheets 的协作/视图层：<a class="chip" href="https://www.reddit.com/r/googlesheets/comments/1y7uey5/" target="_blank" rel="noopener">reddit:1y7uey5</a>（分组行排序后散架）、<a class="chip" href="https://www.reddit.com/r/googlesheets/comments/1xyop3p/" target="_blank" rel="noopener">reddit:1xyop3p</a>（QUERY 结果无法真正只读）、<a class="chip" href="https://www.reddit.com/r/googlesheets/comments/1xhst2h/" target="_blank" rel="noopener">reddit:1xhst2h</a>（不能拆窗）、<a class="chip" href="https://www.reddit.com/r/googlesheets/comments/1xupwif/" target="_blank" rel="noopener">reddit:1xupwif</a>（格式不能随数据镜像）、<a class="chip" href="https://www.reddit.com/r/googlesheets/comments/1xuljhc/" target="_blank" rel="noopener">reddit:1xuljhc</a>（权限变更无历史）。日文/中文侧集中在本地 xlsx 的结构层：<a class="chip" href="https://qiita.com/shu15511551/items/1bd62fdb86fa7c2a17db" target="_blank" rel="noopener">qiita:1bd62fdb86fa7c2a17db</a> 要用"X 光"看公式依赖和死单元格，<a class="chip" href="https://www.reddit.com/r/excel/comments/1y10wut/" target="_blank" rel="noopener">reddit:1y10wut</a> 要把宽表变成手机能看的窄版，<a class="chip" href="https://meta.appinn.net/t/topic/97149" target="_blank" rel="noopener">forum:appinn:97149</a> 只想轻量打开 20MB+ 的 xlsx。同一个"官方不给我改"，英文往协作流程要，日文中文往文件内部结构和本地性能要。</p>
-<p><strong>2. 照片要"原地浏览、标签可带走"</strong>
-<a class="chip" href="https://www.reddit.com/r/macapps/comments/1xhwqwp/" target="_blank" rel="noopener">reddit:1xhwqwp</a> 明确提到 XMP sidecar、拒绝导入数据库；<a class="chip" href="https://www.reddit.com/r/macapps/comments/1xusmuu/" target="_blank" rel="noopener">reddit:1xusmuu</a> 要"不导入文件 + 相册级标签搜索 + 局域网浏览"；<a class="chip" href="https://softwarerecs.stackexchange.com/questions/95812/how-to-transfer-photos-from-icloud-photos-to-google-drive" target="_blank" rel="noopener">se:softwarerecs:95812</a> 关心迁移后元数据/日期是否丢失；<a class="chip" href="https://www.v2ex.com/t/1260319" target="_blank" rel="noopener">v2ex:1260319</a> 的中文说法完全不同——不关心格式开放，只关心"能不能自动把我家孩子的照片从群里筛出来归档到 NAS"。英文的诉求是"别锁定我的数据"，中文的诉求是"帮我自动收拢散落的东西"。</p>
-<p><strong>3. 笔记软件里的非 Markdown 文件应当是一等公民</strong>
-<a class="chip" href="https://forum.obsidian.md/t/add-tags-to-pdf-and-other-file-types-for-compatibillity-with-bases/121798" target="_blank" rel="noopener">forum:obsidian:121798</a>（帖子数 2，平台标为 forum + reddit）要给 PDF 打标签以便 Bases 查询；<a class="chip" href="https://forum.obsidian.md/t/support-ico-image-files/122371" target="_blank" rel="noopener">forum:obsidian:122371</a> 抱怨 <code>.ico</code> 不算图片；<a class="chip" href="https://discourse.joplinapp.org/t/images-as-notes/51504" target="_blank" rel="noopener">forum:joplin:51504</a> 想让图片本身成为一条笔记。三个宿主、三种说法，底层是同一件事：附件在列表、搜索、查询里不可见。</p>
-<p><strong>4. 待办工具：免费 + 小组件 + 别臃肿</strong>
-<a class="chip" href="https://meta.appinn.net/t/topic/96362" target="_blank" rel="noopener">forum:appinn:96362</a>（Microsoft To Do 停用，要"简洁、免费、多端同步、带桌面小组件"）、<a class="chip" href="https://www.reddit.com/r/productivity/comments/1xypr1m/" target="_blank" rel="noopener">reddit:1xypr1m</a>（免费 + Google 同步 + 安卓小组件 + 任务日历一体）、<a class="chip" href="https://www.reddit.com/r/productivity/comments/1xwf226/" target="_blank" rel="noopener">reddit:1xwf226</a>（免费 + 艾森豪威尔矩阵 + 重复任务）、<a class="chip" href="https://www.reddit.com/r/productivity/comments/1xid69e/" target="_blank" rel="noopener">reddit:1xid69e</a>（规划焦虑，要开箱即用的固定模板）。中文反复用"简洁""不够轻量""收费贵"，英文反复用"不要把核心功能锁进订阅"。这是本批数据里跨社区说法最一致的一类需求，但也最挤。</p>
-<p><strong>5. 信息流降噪，平台自己不做</strong>
-<a class="chip" href="https://news.ycombinator.com/item?id=48418942" target="_blank" rel="noopener">hn:48418942</a> 想在 HN 上过滤 AI 帖（但指出纯标题正则不够，正文才是核心）；<a class="chip" href="https://news.ycombinator.com/item?id=50427481" target="_blank" rel="noopener">hn:50427481</a> 想用 LLM 过滤 Facebook 信息流里的原生广告（uBlock 规则无效）；<a class="chip" href="https://www.reddit.com/r/browsers/comments/1x6mt90/" target="_blank" rel="noopener">reddit:1x6mt90</a> 想要"只显示 2022 年前、有可验证日期的搜索结果"；<a class="chip" href="https://www.reddit.com/r/chrome/comments/1xqaqhb/" target="_blank" rel="noopener">reddit:1xqaqhb</a> 要拦 pushState 污染历史。说法差异在于判据：HN 关心正文语义，reddit 关心时间戳和页面噪音。</p>
-<p><strong>6. Chrome 标签页/侧栏体验（仅 reddit，但密度极高）</strong>
-<a class="chip" href="https://www.reddit.com/r/chrome/comments/1y58z7z/" target="_blank" rel="noopener">reddit:1y58z7z</a>（关闭后跳到别的标签组）、<a class="chip" href="https://www.reddit.com/r/chrome/comments/1xov2rh/" target="_blank" rel="noopener">reddit:1xov2rh</a>（历史记录被合并）、<a class="chip" href="https://www.reddit.com/r/chrome/comments/1wbwhvj/" target="_blank" rel="noopener">reddit:1wbwhvj</a>（右键菜单太杂）、<a class="chip" href="https://www.reddit.com/r/browsers/comments/1y4dd9g/" target="_blank" rel="noopener">reddit:1y4dd9g</a>（Brave 竖标签不能单独隐藏）、<a class="chip" href="https://www.reddit.com/r/chrome/comments/1y512na/" target="_blank" rel="noopener">reddit:1y512na</a>（标签字体随更新被重置）、<a class="chip" href="https://www.reddit.com/r/browsers/comments/1xzrryr/" target="_blank" rel="noopener">reddit:1xzrryr</a>（Helium 与手机 Brave 书签历史不同步）、<a class="chip" href="https://www.reddit.com/r/macapps/comments/1y92cpw/" target="_blank" rel="noopener">reddit:1y92cpw</a>（SideTab 停更找替代）。这类需求在其他社区完全没有对应，是英文社区独有的密集带。</p>
+<ul>
+<li><strong>Obsidian 附件标签</strong><a class="chip" href="https://forum.obsidian.md/t/add-tags-to-pdf-and-other-file-types-for-compatibillity-with-bases/121798" target="_blank" rel="noopener">forum:obsidian:121798</a> 同时出现在 forum 与 reddit。forum 侧强调给 PDF 等非笔记文件本身加可被 Bases 查询的标签；reddit 侧同样痛点是只能把 PDF 嵌入笔记再给笔记打标签，导致笔记杂乱。共同空缺是“附件本身携带标签”，而不是 sidecar 变通。</li>
+<li><strong>Android 让 Obsidian 直接打开 .md</strong><a class="chip" href="https://www.reddit.com/r/ObsidianMD/comments/1uje8i4/" target="_blank" rel="noopener">reddit:1uje8i4</a> 平台为 forum、reddit。说法集中在文件管理器点击 .md 时 Obsidian 不进“打开方式”，只能先移入 vault 再搜索打开；不同平台用户都想要系统级“打开方式”接续，而不是 vault 内打开。</li>
+<li><strong>浏览器信息流内容过滤</strong><a class="chip" href="https://news.ycombinator.com/item?id=48418942" target="_blank" rel="noopener">hn:48418942</a> 要过滤 Hacker News 上的 AI 内容，指出标题正则不够、需要正文级判断；<a class="chip" href="https://www.reddit.com/r/browsers/comments/1x6mt90/" target="_blank" rel="noopener">reddit:1x6mt90</a> 要屏蔽 AI 生成内容和 2022 年后内容，并移除图片标签页。两者都要浏览器扩展，但 HN 侧重“内容是否 AI”，reddit 侧重“按日期截断搜索结果”。</li>
+<li><strong>任务/待办替代</strong><a class="chip" href="https://meta.appinn.net/t/topic/96362" target="_blank" rel="noopener">forum:appinn:96362</a> 因 Microsoft To Do 停用找免费、多端同步、Windows+安卓桌面小组件替代；<a class="chip" href="https://www.reddit.com/r/productivity/comments/1xwf226/" target="_blank" rel="noopener">reddit:1xwf226</a> 要免费安卓艾森豪威尔矩阵+重复任务+小组件；<a class="chip" href="https://www.reddit.com/r/productivity/comments/1xypr1m/" target="_blank" rel="noopener">reddit:1xypr1m</a> 要免费、Google 同步、任务+日历、安卓小组件。中文论坛更重旧数据迁移和多端桌面小组件，reddit 更重免费与特定视图/同步。</li>
+<li><strong>表格增强</strong>reddit 多个需求集中在 Google Sheets/Excel 的日常操作、格式镜像、拆分窗口、单列拆分（如 <a class="chip" href="https://www.reddit.com/r/googlesheets/comments/1y7uey5/" target="_blank" rel="noopener">reddit:1y7uey5</a>、<a class="chip" href="https://www.reddit.com/r/googlesheets/comments/1xupwif/" target="_blank" rel="noopener">reddit:1xupwif</a>、<a class="chip" href="https://www.reddit.com/r/googlesheets/comments/1xhst2h/" target="_blank" rel="noopener">reddit:1xhst2h</a>、<a class="chip" href="https://www.reddit.com/r/googlesheets/comments/1ya7ii0/" target="_blank" rel="noopener">reddit:1ya7ii0</a>）；<a class="chip" href="https://qiita.com/shu15511551/items/1bd62fdb86fa7c2a17db" target="_blank" rel="noopener">qiita:1bd62fdb86fa7c2a17db</a> 则要“像 X 光一样”解析 Excel 公式依赖、死代码和隐藏引用。共同点是表格工具不够透明/不够顺手，但 reddit 偏操作体验，qiita 偏审计与重构。</li>
+</ul>
 </div></details><details class="fold"><summary>不建议做的</summary><div class="detail">
-<p><strong>1. 宿主应用官方"下一版就会做"的功能补齐</strong>
-<a class="chip" href="https://github.com/microsoft/PowerToys/issues/52387" target="_blank" rel="noopener">gh:microsoft/PowerToys#52387</a>、#52313、#52247、#52243、#52231、#52089、#51984、#51989 这 8 条里有好几条已经被标记为其它 issue 的重复或有官方原型分支；<a class="chip" href="https://github.com/microsoft/vscode/issues/349192" target="_blank" rel="noopener">gh:microsoft/vscode#349192</a>（Copilot 默认模型）在 Copilot CLI 里已经有 <code>/model --global</code>，<a class="chip" href="https://github.com/microsoft/vscode/issues/350220" target="_blank" rel="noopener">gh:microsoft/vscode#350220</a> 官方已有 <code>agents/automation-proposal</code> 原型分支；<a class="chip" href="https://forum.obsidian.md/t/add-much-bigger-zoom-out-for-canvas-like-figma/122149" target="_blank" rel="noopener">forum:obsidian:122149</a> / 122150 / 122127 分别是 Canvas 缩放、缩放动画、Bases 汇总复制，都是核心渲染层的事。原因一致：插件只能打补丁，官方一合入就归零，且这批需求付费意愿普遍是 1–2，连时间成本都收不回来。</p>
-<p><strong>2. 用户只是"不知道已有功能"的需求</strong>
-<a class="chip" href="https://www.reddit.com/r/googlesheets/comments/1ya7ii0/" target="_blank" rel="noopener">reddit:1ya7ii0</a>（单列拆成三列，Sheets 自带"拆分文字到列"和 TRANSPOSE 就能做）、<a class="chip" href="https://www.v2ex.com/t/1260259" target="_blank" rel="noopener">v2ex:1260259</a> 里纯粹的"空间分析"那一半（WizTree 免费且成熟）、<a class="chip" href="https://meta.appinn.net/t/topic/97149" target="_blank" rel="noopener">forum:appinn:97149</a>（轻量 xlsx，回复里 GridCraft 和 Excel 便携版已能顶）、<a class="chip" href="https://www.reddit.com/r/browsers/comments/1wcx47y/" target="_blank" rel="noopener">reddit:1wcx47y</a>（安静试优惠码，原帖自己就承认 Coupert 已基本满足）、<a class="chip" href="https://www.reddit.com/r/excel/comments/1xp4969/" target="_blank" rel="noopener">reddit:1xp4969</a>（Excel 散点图填充，回复给出的面积图/Matplotlib 方案已能凑合）。这类需求的教育成本低于开发成本，且免费方案足够好。</p>
-<p><strong>3. 需要系统底层驱动或平台级权限的</strong>
-<a class="chip" href="https://www.reddit.com/r/software/comments/1y8jqmn/" target="_blank" rel="noopener">reddit:1y8jqmn</a>（要重映射 M65 的 DPI/狙击键和陀螺仪，需要 HID 驱动层，X-Mouse Button Control 都做不到）、<a class="chip" href="https://meta.appinn.net/t/topic/96240" target="_blank" rel="noopener">forum:appinn:96240</a>（安卓全局手势，绕不开无障碍服务常驻和耗电/掉服务）、<a class="chip" href="https://github.com/flameshot-org/flameshot/issues/4894" target="_blank" rel="noopener">gh:flameshot-org/flameshot#4894</a>（Wayland 跨屏截图）、<a class="chip" href="https://news.ycombinator.com/item?id=50622142" target="_blank" rel="noopener">hn:50622142</a>（Linux 补丁运行时）、<a class="chip" href="https://softwarerecs.stackexchange.com/questions/95785/%d0%9a%d0%b0%d0%ba-%d1%81%d0%b4%d0%b5%d0%bb%d0%b0%d1%82%d1%8c-%d0%b8%d0%b7%d0%be%d0%bb%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d0%be%d0%b5-%d0%be%d0%ba%d1%80%d1%83%d0%b6%d0%b5%d0%bd%d0%b8%d0%b5-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b0%d0%b7%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b8-%d0%bd%d0%b0-c" target="_blank" rel="noopener">se:softwarerecs:95785</a>（MSVC 隔离环境）。难度全在 4 档，一个人 + AI 做不动，也没有付费支撑。</p>
-<p><strong>4. 强依赖闭源接口或处于灰区</strong>
-<a class="chip" href="https://www.v2ex.com/t/1260319" target="_blank" rel="noopener">v2ex:1260319</a>（自动从微信群筛孩子照片，微信无开放 API，且现有唯一接近的方案仅限 Windows 的技能形式）、<a class="chip" href="https://www.v2ex.com/t/1259451" target="_blank" rel="noopener">v2ex:1259451</a>（跨美团/饿了么批量申请发票，各平台无接口，只能人工催）、<a class="chip" href="https://www.reddit.com/r/Notion/comments/1xfr8v3/" target="_blank" rel="noopener">reddit:1xfr8v3</a>（iMessage/WhatsApp 收进 Notion，WhatsApp 侧至今没有干净方案）、<a class="chip" href="https://softwarerecs.stackexchange.com/questions/95812/how-to-transfer-photos-from-icloud-photos-to-google-drive" target="_blank" rel="noopener">se:softwarerecs:95812</a>（iCloud 照片大批量迁 Google Drive）、<a class="chip" href="https://www.reddit.com/r/chrome_extensions/comments/1y60tkf/" target="_blank" rel="noopener">reddit:1y60tkf</a>（打通商店流量、扩展内行为和付费三套 GA property，要 BigQuery + 商店数据，还得自己写 ETL）。这些一旦平台改接口就死，且合规风险高。</p>
-<p><strong>5. 纯个人审美偏好、受众极小的体验微调</strong>
-<a class="chip" href="https://forum.obsidian.md/t/in-graph-view-just-put-the-node-name-above-the-mouse-not-below-it-please/122235" target="_blank" rel="noopener">forum:obsidian:122235</a>（图谱节点名被鼠标挡住）、<a class="chip" href="https://www.reddit.com/r/ObsidianMD/comments/1xxxckh/" target="_blank" rel="noopener">reddit:1xxxckh</a>（要横跨编辑区的打字机光标条和逐字打印动画）、<a class="chip" href="https://forum.obsidian.md/t/move-the-ribbons-position/121628" target="_blank" rel="noopener">forum:obsidian:121628</a>（把 ribbon 挪到右上角）、<a class="chip" href="https://www.reddit.com/r/macapps/comments/1xrbyal/" target="_blank" rel="noopener">reddit:1xrbyal</a>（菜单栏插空白占位强制出箭头）、<a class="chip" href="https://meta.appinn.net/t/topic/96684" target="_blank" rel="noopener">forum:appinn:96684</a>（Win11 文件夹缩略图改 3×3）、<a class="chip" href="https://qiita.com/masagl07s/items/93222ccb20f3e43117fb" target="_blank" rel="noopener">qiita:93222ccb20f3e43117fb</a>（给 elecxzy 加快捷键速查面板，付费意愿 1）。付费意愿 1–2、受众常常只有发帖人自己，且大多能被一条 CSS 片段或主题覆盖。</p>
+<ul>
+<li><strong>又一个大而全的磁盘扫描/空间可视化工具</strong><a class="chip" href="https://www.v2ex.com/t/1260259" target="_blank" rel="noopener">v2ex:1260259</a> 的空缺描述已列出 TreeSize、WizTree、Win-Top、light-c、roomy、Cleanly 等成熟工具，通用层拥挤且误删风险高；只适合做“安全删除+回滚”的窄切口，不适合再做扫描器。</li>
+<li><strong>依赖官方未开放 API 的核心编辑器行为修正</strong>如 <a class="chip" href="https://github.com/microsoft/vscode/issues/351414" target="_blank" rel="noopener">gh:microsoft/vscode#351414</a> 官方已开始实现 Alt+点击侧边打开，<a class="chip" href="https://forum.obsidian.md/t/improve-extend-ignore-accents-diacritics-in-single-file-search-find/121959" target="_blank" rel="noopener">forum:obsidian:121959</a> 官方 1.15+ 已部分支持忽略变音符号，<a class="chip" href="https://www.reddit.com/r/Notion/comments/1y0983m/" target="_blank" rel="noopener">reddit:1y0983m</a> 的 Notion 回退设置未来会失效。此类插件生命周期短，容易被官方更新覆盖。</li>
+<li><strong>底层硬件/系统级控制</strong>鼠标按键与陀螺仪重映射（<a class="chip" href="https://www.reddit.com/r/software/comments/1y8jqmn/" target="_blank" rel="noopener">reddit:1y8jqmn</a>）、限制应用窗口只在指定显示器打开（<a class="chip" href="https://github.com/microsoft/PowerToys/issues/52243" target="_blank" rel="noopener">gh:microsoft/PowerToys#52243</a>）、Dock 指定左屏右边缘（<a class="chip" href="https://www.reddit.com/r/macapps/comments/1y73vy1/" target="_blank" rel="noopener">reddit:1y73vy1</a>）、Android 全局下拉手势（<a class="chip" href="https://meta.appinn.net/t/topic/96240" target="_blank" rel="noopener">forum:appinn:96240</a>）、Flameshot 跨屏截图（<a class="chip" href="https://github.com/flameshot-org/flameshot/issues/4894" target="_blank" rel="noopener">gh:flameshot-org/flameshot#4894</a>）。难度多为 4，涉及驱动/系统权限/多设备测试，个人 AI 辅助开发维护成本高。</li>
+<li><strong>已有成熟免费或低价方案的通用工具</strong>购物优惠码已有 Coupert 基本满足（<a class="chip" href="https://www.reddit.com/r/browsers/comments/1wcx47y/" target="_blank" rel="noopener">reddit:1wcx47y</a> 提到）；图片去背景+放大分散在 remove.bg、macOS 自带、Photoshop、Upscayl、Topaz 等（<a class="chip" href="https://www.reddit.com/r/macapps/comments/1y03mz1/" target="_blank" rel="noopener">reddit:1y03mz1</a>）；轻量 xlsx 查看已有 WPS、GridCraft、绿色版等（<a class="chip" href="https://meta.appinn.net/t/topic/97149" target="_blank" rel="noopener">forum:appinn:97149</a>）；任务待办已有 TickTick、Todoist、滴答、开源 Tasks 等（<a class="chip" href="https://meta.appinn.net/t/topic/96362" target="_blank" rel="noopener">forum:appinn:96362</a>、<a class="chip" href="https://www.reddit.com/r/productivity/comments/1xypr1m/" target="_blank" rel="noopener">reddit:1xypr1m</a>）。付费意愿普遍低，获客难。</li>
+<li><strong>平台数据依赖强、合规或验证困难的商业工具</strong>GA 三套 property 端到端归因（<a class="chip" href="https://www.reddit.com/r/chrome_extensions/comments/1y60tkf/" target="_blank" rel="noopener">reddit:1y60tkf</a>）、GPU 租赁比价与套利（<a class="chip" href="https://news.ycombinator.com/item?id=50427769" target="_blank" rel="noopener">hn:50427769</a>）、iCloud 照片批量迁移 Google Drive（<a class="chip" href="https://softwarerecs.stackexchange.com/questions/95812/how-to-transfer-photos-from-icloud-photos-to-google-drive" target="_blank" rel="noopener">se:softwarerecs:95812</a>）、Audible 离线替代（<a class="chip" href="https://news.ycombinator.com/item?id=50678838" target="_blank" rel="noopener">hn:50678838</a>）、Notion block 计数（<a class="chip" href="https://www.reddit.com/r/Notion/comments/1y6mp6a/" target="_blank" rel="noopener">reddit:1y6mp6a</a>，回复指出单人工作区无上限，需求本身消解）。需要账号、API、支付、版权或平台数据，个人开发难闭环。</li>
+</ul>
 </div></details><details class="fold"><summary>英文、日文、中文社区的差异</summary><div class="detail">
-<p><strong>英文社区（reddit 为主，hn / se / github 补充）</strong>
-体量最大、形态最具体。用户描述需求时几乎都会给出参照物和竞品名——"像 Letterboxd 那样的 EXIF 统计"（<a class="chip" href="https://www.reddit.com/r/SomebodyMakeThis/comments/1y1cxl5/" target="_blank" rel="noopener">reddit:1y1cxl5</a>）、"像 Picasa 那样不导入数据库"（<a class="chip" href="https://www.reddit.com/r/macapps/comments/1xhwqwp/" target="_blank" rel="noopener">reddit:1xhwqwp</a>）、"像 Scribe 那样但要做线下流程"（<a class="chip" href="https://www.reddit.com/r/productivity/comments/1xedimn/" target="_blank" rel="noopener">reddit:1xedimn</a>）、"SideTab 停更了找替代"（<a class="chip" href="https://www.reddit.com/r/macapps/comments/1y92cpw/" target="_blank" rel="noopener">reddit:1y92cpw</a>），这意味着需求边界清楚、可直接对标。第二个特征是<strong>对"数据主权"和"订阅制"的敏感</strong>：反复出现"不要导入专有数据库""标签要能带走""不要把核心功能锁进订阅"。第三是 Chrome 使用体验的密集带——标签页、历史记录、右键菜单、垂直标签栏、侧边栏，7 条全在 reddit，其他社区完全没有对应。机会在于：把一个明确的参照物在它做不到的地方补齐（不导入库的 Picasa、能连续轮播的 YouTube），并用一次性买断或开源捐赠避免订阅反弹。hn 和 github 那部分则是另一个物种：GPU 比价、SSH 密钥警告、Linux 补丁运行时、晶圆图册，付费意愿普遍 2，属于极客自娱，不适合一个人做产品。</p>
-<p><strong>日文社区（Qiita，仅 3 条，但特征极其鲜明）</strong>
-三条需求（<a class="chip" href="https://qiita.com/shu15511551/items/1bd62fdb86fa7c2a17db" target="_blank" rel="noopener">qiita:1bd62fdb86fa7c2a17db</a>、<a class="chip" href="https://qiita.com/masagl07s/items/93222ccb20f3e43117fb" target="_blank" rel="noopener">qiita:93222ccb20f3e43117fb</a>、<a class="chip" href="https://qiita.com/Kushakonmaster/items/7cc87ee688f5d8060f4c" target="_blank" rel="noopener">qiita:7cc87ee688f5d8060f4c</a>）全部是"既有本地工具的细节手感问题"：剪贴板历史工具希望按上方向键能从列表底部循环回顶部、键盘编辑器希望补一个 F12 快捷键速查面板、Excel 工作簿希望能像 X 光一样看公式依赖和隐藏结构。颗粒度极小、描述极精确、几乎不涉及联网和协作，付费意愿 1–3 偏低。机会在于这类需求几乎没有竞品（现有工具都"能用但不顺手"），做出的东西忠诚度高、可长期维护；但市场天花板明显，只能作为小体量长青工具而不是增长型产品。另外要特别注意：日文这三条全部围绕<strong>键盘操作</strong>，这是一个统一的设计线索。</p>
-<p><strong>中文社区（v2ex + forum.appinn）</strong>
-侧重"生活与办公杂务的自动化"，而不是软件本身的界面手感：C 盘清理（<a class="chip" href="https://www.v2ex.com/t/1260259" target="_blank" rel="noopener">v2ex:1260259</a>）、微信群孩子照片归档（<a class="chip" href="https://www.v2ex.com/t/1260319" target="_blank" rel="noopener">v2ex:1260319</a>）、父母打卡提现（<a class="chip" href="https://www.v2ex.com/t/1258661" target="_blank" rel="noopener">v2ex:1258661</a>）、外卖发票汇总（<a class="chip" href="https://www.v2ex.com/t/1259451" target="_blank" rel="noopener">v2ex:1259451</a>）、To Do 停用后找替代（<a class="chip" href="https://meta.appinn.net/t/topic/96362" target="_blank" rel="noopener">forum:appinn:96362</a>）、安卓下拉通知手势（<a class="chip" href="https://meta.appinn.net/t/topic/96240" target="_blank" rel="noopener">forum:appinn:96240</a>）、EPUB 按微信读书排版整理（<a class="chip" href="https://meta.appinn.net/t/topic/96946" target="_blank" rel="noopener">forum:appinn:96946</a>）。付费意愿分布最极端：最高的是 <a class="chip" href="https://www.v2ex.com/t/1260319" target="_blank" rel="noopener">v2ex:1260319</a> 和 <a class="chip" href="https://www.reddit.com/r/AppIdeas/comments/1y7jb1w/" target="_blank" rel="noopener">reddit:1y7jb1w</a> 的 4 分，最低的是 1 分。高频词是"简洁""轻量""免费""别臃肿"，对国产平台生态（微信、美团、饿了么、MIUI）依赖极深。机会在于中文社区独有的高付费意愿场景（群照片归档、小企业琐事），但这些恰恰因为平台不开放接口而最难落地；真正可做的是中间地带——本地文件和办公表格类的轻工具，既有硬痛点又不碰平台墙。</p>
-<p><strong>一个横向观察</strong>：同一个底层需求在不同社区的表述完全不同。英文说"我的标签不要被你的数据库锁住"，中文说"帮我把群里的照片自动收起来"，日文干脆不提这件事。做国际化产品时，功能可以复用，但<strong>卖点文案必须按社区重写</strong>。</p>
-</div></details><details class="fold"><summary>引用的需求</summary><div class="detail">
-<div class="table"><table>
-<thead>
-<tr>
-<th>ID</th>
-<th>需求</th>
-<th>原帖</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>forum:obsidian:121959</code></td>
-<td>让 Obsidian 单文件内查找完整支持忽略重音符号（变音符号）</td>
-<td><a target="_blank" rel="noopener" href="https://forum.obsidian.md/t/improve-extend-ignore-accents-diacritics-in-single-file-search-find/121959">链接</a></td>
-</tr>
-<tr>
-<td><code>forum:joplin:51760</code></td>
-<td>Joplin Markdown 编辑器混合格式选区下加粗等命令行为不一致，希望统一处理逻辑</td>
-<td><a target="_blank" rel="noopener" href="https://discourse.joplinapp.org/t/improve-behavior-of-markdown-editor-formatting-commands-when-selections-contain-mixed-formatting/51760">链接</a></td>
-</tr>
-<tr>
-<td><code>gh:microsoft/vscode#351399</code></td>
-<td>在 VS Code 聊天回复中为公式符号和术语添加悬停定义</td>
-<td><a target="_blank" rel="noopener" href="https://github.com/microsoft/vscode/issues/351399">链接</a></td>
-</tr>
-<tr>
-<td><code>forum:inkdrop:5614</code></td>
-<td>在 Inkdrop 预览模式下折叠/展开代码块</td>
-<td><a target="_blank" rel="noopener" href="https://forum.inkdrop.app/t/option-to-collapse-code-blocks/5614">链接</a></td>
-</tr>
-<tr>
-<td><code>qiita:93222ccb20f3e43117fb</code></td>
-<td>为键盘驱动的 elecxzy 编辑器补一个快捷键速查面板和更友好的文件浏览体验</td>
-<td><a target="_blank" rel="noopener" href="https://qiita.com/masagl07s/items/93222ccb20f3e43117fb">链接</a></td>
-</tr>
-<tr>
-<td><code>v2ex:1260259</code></td>
-<td>寻找能有效清理 C 盘空间的小工具</td>
-<td><a target="_blank" rel="noopener" href="https://www.v2ex.com/t/1260259">链接</a></td>
-</tr>
-<tr>
-<td><code>gh:microsoft/PowerToys#52387</code></td>
-<td>把单个窗口固定到指定位置、显示器和虚拟桌面，并可一键释放</td>
-<td><a target="_blank" rel="noopener" href="https://github.com/microsoft/PowerToys/issues/52387">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1y8p888</code></td>
-<td>能批量给文件夹及其子文件夹上色的工具</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/software/comments/1y8p888/">链接</a></td>
-</tr>
-<tr>
-<td><code>qiita:7cc87ee688f5d8060f4c</code></td>
-<td>剪贴板历史工具需要能用方向键从下往上快速选择条目</td>
-<td><a target="_blank" rel="noopener" href="https://qiita.com/Kushakonmaster/items/7cc87ee688f5d8060f4c">链接</a></td>
-</tr>
-<tr>
-<td><code>gh:flameshot-org/flameshot#4894</code></td>
-<td>Flameshot 多显示器截图体验回退，希望恢复跨屏截图并简化显示器选择</td>
-<td><a target="_blank" rel="noopener" href="https://github.com/flameshot-org/flameshot/issues/4894">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1y9jrg0</code></td>
-<td>把 YouTube 订阅变成老式电视频道随机轮播的 Chrome 扩展</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/AppIdeas/comments/1y9jrg0/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xqaqhb</code></td>
-<td>阻止网站滥用 pushState 在历史记录里塞入大量重复条目</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/chrome/comments/1xqaqhb/">链接</a></td>
-</tr>
-<tr>
-<td><code>hn:48418942</code></td>
-<td>在 Hacker News 上过滤掉 AI 相关内容的浏览器扩展</td>
-<td><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=48418942">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1x6mt90</code></td>
-<td>屏蔽 AI 生成内容和 2022 年后内容的浏览器扩展</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/browsers/comments/1x6mt90/">链接</a></td>
-</tr>
-<tr>
-<td><code>v2ex:1259451</code></td>
-<td>外卖/餐饮消费后方便地汇总申请开发票用于报销</td>
-<td><a target="_blank" rel="noopener" href="https://www.v2ex.com/t/1259451">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1y7uey5</code></td>
-<td>在 Google Sheets 中实现类似任务管理器的可展开/折叠分组下拉列表</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/googlesheets/comments/1y7uey5/">链接</a></td>
-</tr>
-<tr>
-<td><code>qiita:1bd62fdb86fa7c2a17db</code></td>
-<td>希望有工具能像X光一样解析Excel工作簿的内部结构（公式依赖、死代码、隐藏引用）</td>
-<td><a target="_blank" rel="noopener" href="https://qiita.com/shu15511551/items/1bd62fdb86fa7c2a17db">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xupwif</code></td>
-<td>把主表的数据和格式（颜色、字体、边框）同步镜像到多个部门子表</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/googlesheets/comments/1xupwif/">链接</a></td>
-</tr>
-<tr>
-<td><code>forum:appinn:97149</code></td>
-<td>寻找 Windows 上轻量、免费、离线的 xlsx 表格软件</td>
-<td><a target="_blank" rel="noopener" href="https://meta.appinn.net/t/topic/97149">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xnfpsl</code></td>
-<td>邮件合并批量发送 PDF 时，希望 PDF 文件名和邮件主题能自动带上收件人姓名</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/excel/comments/1xnfpsl/">链接</a></td>
-</tr>
-<tr>
-<td><code>forum:appinn:96362</code></td>
-<td>微软 To Do 停用后，寻找简洁、免费、多端同步且带桌面小组件的待办替代品</td>
-<td><a target="_blank" rel="noopener" href="https://meta.appinn.net/t/topic/96362">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xwf226</code></td>
-<td>寻找带重复任务功能的艾森豪威尔矩阵安卓小组件应用</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/productivity/comments/1xwf226/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1y7jb1w</code></td>
-<td>为小企业主解决重复性琐事的一系列小型工具（催款、菜单同步、简易工单管理等）</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/AppIdeas/comments/1y7jb1w/">链接</a></td>
-</tr>
-<tr>
-<td><code>v2ex:1258661</code></td>
-<td>做一个让父母锻炼打卡就能提现的激励小程序</td>
-<td><a target="_blank" rel="noopener" href="https://www.v2ex.com/t/1258661">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xhwqwp</code></td>
-<td>想要一个像 Picasa 那样原地浏览文件夹、不导入数据库的照片管理工具</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/macapps/comments/1xhwqwp/">链接</a></td>
-</tr>
-<tr>
-<td><code>se:softwarerecs:95812</code></td>
-<td>把 iCloud 照片批量迁移到 Google Drive 的便捷工具</td>
-<td><a target="_blank" rel="noopener" href="https://softwarerecs.stackexchange.com/questions/95812/how-to-transfer-photos-from-icloud-photos-to-google-drive">链接</a></td>
-</tr>
-<tr>
-<td><code>v2ex:1260319</code></td>
-<td>自动从微信群中筛选并备份自家孩子的照片、视频和作品到 NAS 或云盘</td>
-<td><a target="_blank" rel="noopener" href="https://www.v2ex.com/t/1260319">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1y1cxl5</code></td>
-<td>为摄影师做 Letterboxd 风格的 EXIF 统计与品味分析工具</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/SomebodyMakeThis/comments/1y1cxl5/">链接</a></td>
-</tr>
-<tr>
-<td><code>se:softwarerecs:95785</code></td>
-<td>为 C++ 开发（VS Code + CMake + MSVC）创建可脚本化的隔离环境</td>
-<td><a target="_blank" rel="noopener" href="https://softwarerecs.stackexchange.com/questions/95785/%d0%9a%d0%b0%d0%ba-%d1%81%d0%b4%d0%b5%d0%bb%d0%b0%d1%82%d1%8c-%d0%b8%d0%b7%d0%be%d0%bb%d0%b8%d1%80%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d0%be%d0%b5-%d0%be%d0%ba%d1%80%d1%83%d0%b6%d0%b5%d0%bd%d0%b8%d0%b5-%d0%b4%d0%bb%d1%8f-%d1%80%d0%b0%d0%b7%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%ba%d0%b8-%d0%bd%d0%b0-c">链接</a></td>
-</tr>
-<tr>
-<td><code>hn:50427769</code></td>
-<td>希望有一个 GPU 租赁比价与套利平台</td>
-<td><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50427769">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1y60tkf</code></td>
-<td>把 Chrome 扩展的商店流量、扩展内行为和付费转化三套 GA 数据打通，做端到端归因</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/chrome_extensions/comments/1y60tkf/">链接</a></td>
-</tr>
-<tr>
-<td><code>hn:50549240</code></td>
-<td>希望 SSH 主机密钥变更警告能提供更有用的信息，帮助用户判断该不该信任新密钥</td>
-<td><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50549240">链接</a></td>
-</tr>
-<tr>
-<td><code>forum:appinn:96240</code></td>
-<td>安卓上免费开源的全局下拉通知栏手势工具</td>
-<td><a target="_blank" rel="noopener" href="https://meta.appinn.net/t/topic/96240">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xedimn</code></td>
-<td>为家务等线下流程制作分步骤图文操作指南的工具</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/productivity/comments/1xedimn/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1y92549</code></td>
-<td>在安卓上把临时 content:// 的 HTML 文件永久保存到本地</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/browsers/comments/1y92549/">链接</a></td>
-</tr>
-<tr>
-<td><code>hn:50675467</code></td>
-<td>希望把网页版科学烹饪食谱工具做成安卓 App</td>
-<td><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50675467">链接</a></td>
-</tr>
-<tr>
-<td><code>forum:obsidian:121647</code></td>
-<td>Obsidian 智能列表的移动行逻辑应可独立开关，恢复单行移动行为</td>
-<td><a target="_blank" rel="noopener" href="https://forum.obsidian.md/t/separate-new-move-line-up-down-logic-from-smart-lists-setting/121647">链接</a></td>
-</tr>
-<tr>
-<td><code>forum:obsidian:121691</code></td>
-<td>Obsidian 智能列表的移动/缩进行为不符合预期，希望改进</td>
-<td><a target="_blank" rel="noopener" href="https://forum.obsidian.md/t/suggestions-on-how-smart-list-actions-commands-should-work-move-line-up-down-indent-unindent/121691">链接</a></td>
-</tr>
-<tr>
-<td><code>forum:obsidian:121617</code></td>
-<td>Obsidian 移动行命令应尊重列表结构和空行分组</td>
-<td><a target="_blank" rel="noopener" href="https://forum.obsidian.md/t/move-line-up-down-should-respect-list-structure-and-empty-line-groups/121617">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xyop3p</code></td>
-<td>希望把 Google Sheets 中 QUERY 结果区域设为真正只读，防止自己误编辑</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/googlesheets/comments/1xyop3p/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xhst2h</code></td>
-<td>在 Google Sheets 中像 LibreOffice 一样拆分窗口，同时查看不同区域的单元格</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/googlesheets/comments/1xhst2h/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xuljhc</code></td>
-<td>想知道 Google 表格的共享权限是否被误改，以及能否查看权限变更历史</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/googlesheets/comments/1xuljhc/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1y10wut</code></td>
-<td>让非技术同事一键把固定格式的 Excel 表格整理成手机易读的窄版</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/excel/comments/1y10wut/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xusmuu</code></td>
-<td>寻找一款不导入文件、支持相册级标签搜索和局域网浏览的 macOS 图片管理器</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/macapps/comments/1xusmuu/">链接</a></td>
-</tr>
-<tr>
-<td><code>forum:obsidian:121798</code></td>
-<td>为 Obsidian 中的 PDF 等非笔记文件添加标签，以便用 Bases 整理</td>
-<td><a target="_blank" rel="noopener" href="https://forum.obsidian.md/t/add-tags-to-pdf-and-other-file-types-for-compatibillity-with-bases/121798">链接</a></td>
-</tr>
-<tr>
-<td><code>forum:obsidian:122371</code></td>
-<td>让 Obsidian 支持 .ico 图标文件的查看与嵌入</td>
-<td><a target="_blank" rel="noopener" href="https://forum.obsidian.md/t/support-ico-image-files/122371">链接</a></td>
-</tr>
-<tr>
-<td><code>forum:joplin:51504</code></td>
-<td>希望 Joplin 支持把图片直接作为笔记保存和浏览</td>
-<td><a target="_blank" rel="noopener" href="https://discourse.joplinapp.org/t/images-as-notes/51504">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xypr1m</code></td>
-<td>寻找一款免费、支持 Google 同步、带安卓小组件的任务+日历一体化应用</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/productivity/comments/1xypr1m/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xid69e</code></td>
-<td>想要一款真正好用、能缓解规划焦虑的任务规划工具</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/productivity/comments/1xid69e/">链接</a></td>
-</tr>
-<tr>
-<td><code>hn:50427481</code></td>
-<td>用 LLM 识别并过滤网页信息流中的广告内容</td>
-<td><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50427481">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1y58z7z</code></td>
-<td>关闭标签页后不要跳到其他标签组，停留在当前组</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/chrome/comments/1y58z7z/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xov2rh</code></td>
-<td>Chrome 历史记录只保留同一站点最后一次访问，希望完整记录每次页面/单页应用跳转</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/chrome/comments/1xov2rh/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1wbwhvj</code></td>
-<td>精简 Chrome 右键菜单，去掉不需要的菜单项</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/chrome/comments/1wbwhvj/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1y4dd9g</code></td>
-<td>Brave 浏览器希望单独隐藏垂直标签栏但保留地址栏</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/browsers/comments/1y4dd9g/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1y512na</code></td>
-<td>Chrome 更新后标签页字体变小，希望有办法固定字体大小</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/chrome/comments/1y512na/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xzrryr</code></td>
-<td>在 Helium 桌面浏览器和手机 Brave 之间同步书签与历史记录</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/browsers/comments/1xzrryr/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1y92cpw</code></td>
-<td>寻找类似 SideTab 的侧边栏快速访问网站工具（支持多标签和隔离会话）</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/macapps/comments/1y92cpw/">链接</a></td>
-</tr>
-<tr>
-<td><code>gh:microsoft/vscode#349192</code></td>
-<td>为 VS Code Copilot Chat 设置默认模型（全局或按仓库）</td>
-<td><a target="_blank" rel="noopener" href="https://github.com/microsoft/vscode/issues/349192">链接</a></td>
-</tr>
-<tr>
-<td><code>gh:microsoft/vscode#350220</code></td>
-<td>在 VS Code 聊天中创建自动化时，用审批卡片 UI 替代对话式确认</td>
-<td><a target="_blank" rel="noopener" href="https://github.com/microsoft/vscode/issues/350220">链接</a></td>
-</tr>
-<tr>
-<td><code>forum:obsidian:122149</code></td>
-<td>Obsidian Canvas 需要像 Figma 一样支持更大幅度的缩小视图</td>
-<td><a target="_blank" rel="noopener" href="https://forum.obsidian.md/t/add-much-bigger-zoom-out-for-canvas-like-figma/122149">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1ya7ii0</code></td>
-<td>把单列数据快速拆分粘贴到多列</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/googlesheets/comments/1ya7ii0/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1wcx47y</code></td>
-<td>想要一个只在结账时安静试优惠码、不打扰浏览的极简购物扩展</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/browsers/comments/1wcx47y/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xp4969</code></td>
-<td>在 Excel 散点图中填充折线下方的区域，并保持数据联动更新</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/excel/comments/1xp4969/">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1y8jqmn</code></td>
-<td>寻找可替代 iCUE 的第三方鼠标按键重映射工具</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/software/comments/1y8jqmn/">链接</a></td>
-</tr>
-<tr>
-<td><code>hn:50622142</code></td>
-<td>希望有一个简化版 Linux 漏洞补丁运行时，不强制要求 TPM2 和 measured boot</td>
-<td><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50622142">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xfr8v3</code></td>
-<td>把邮件和聊天消息自动收进 Notion，不用手动复制粘贴</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/Notion/comments/1xfr8v3/">链接</a></td>
-</tr>
-<tr>
-<td><code>forum:obsidian:122235</code></td>
-<td>Obsidian 图谱视图中节点名称被鼠标遮挡，希望显示在鼠标上方</td>
-<td><a target="_blank" rel="noopener" href="https://forum.obsidian.md/t/in-graph-view-just-put-the-node-name-above-the-mouse-not-below-it-please/122235">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xxxckh</code></td>
-<td>在 Obsidian 中实现打字机效果：横向滑动的光标条和逐字打印动画</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/ObsidianMD/comments/1xxxckh/">链接</a></td>
-</tr>
-<tr>
-<td><code>forum:obsidian:121628</code></td>
-<td>把 Obsidian 左侧功能区的 ribbon 栏移到右上角标签栏附近</td>
-<td><a target="_blank" rel="noopener" href="https://forum.obsidian.md/t/move-the-ribbons-position/121628">链接</a></td>
-</tr>
-<tr>
-<td><code>reddit:1xrbyal</code></td>
-<td>在 macOS 菜单栏插入自定义宽度的空白占位，以强制显示隐藏箭头</td>
-<td><a target="_blank" rel="noopener" href="https://www.reddit.com/r/macapps/comments/1xrbyal/">链接</a></td>
-</tr>
-<tr>
-<td><code>forum:appinn:96684</code></td>
-<td>让 Win11 开始菜单的文件夹缩略图预览显示更多格子（3×3 或 4×4）</td>
-<td><a target="_blank" rel="noopener" href="https://meta.appinn.net/t/topic/96684">链接</a></td>
-</tr>
-<tr>
-<td><code>forum:appinn:96946</code></td>
-<td>按微信读书排版规范自动整理本地 EPUB 电子书</td>
-<td><a target="_blank" rel="noopener" href="https://meta.appinn.net/t/topic/96946">链接</a></td>
-</tr>
-</tbody>
-</table></div></div></details><details class="fold"><summary>往期存档</summary><div class="detail archive"><a href="2026-11-29.html">2026-11-29</a><a href="2026-11-28.html">2026-11-28</a><a href="2026-11-27.html">2026-11-27</a><a href="2026-11-26.html">2026-11-26</a><a href="2026-11-25.html">2026-11-25</a><a href="2026-11-24.html">2026-11-24</a><a href="2026-11-23.html">2026-11-23</a><a href="2026-11-22.html">2026-11-22</a><a href="2026-11-21.html">2026-11-21</a><a href="2026-11-20.html">2026-11-20</a><a href="2026-11-19.html">2026-11-19</a><a href="2026-11-18.html">2026-11-18</a><a href="2026-11-17.html">2026-11-17</a><a href="2026-11-16.html">2026-11-16</a><a href="2026-11-15.html">2026-11-15</a><a href="2026-11-14.html">2026-11-14</a><a href="2026-11-13.html">2026-11-13</a><a href="2026-11-12.html">2026-11-12</a><a href="2026-11-11.html">2026-11-11</a><a href="2026-11-10.html">2026-11-10</a><a href="2026-11-09.html">2026-11-09</a><a href="2026-11-08.html">2026-11-08</a><a href="2026-11-07.html">2026-11-07</a><a href="2026-11-06.html">2026-11-06</a><a href="2026-11-05.html">2026-11-05</a><a href="2026-11-04.html">2026-11-04</a><a href="2026-11-03.html">2026-11-03</a><a href="2026-11-02.html">2026-11-02</a><a href="../index.html">最新版</a></div></details>
-  <footer><div class="yard"><img class="ico " src="../assets/flowers.png" width="48" height="40" alt="" aria-hidden="true"><img class="ico " src="../assets/hen.png" width="34" height="34" alt="" aria-hidden="true"><img class="ico " src="../assets/hay.png" width="44" height="46" alt="" aria-hidden="true"><img class="ico " src="../assets/hen2.png" width="34" height="34" alt="" aria-hidden="true"><img class="ico " src="../assets/barrel.png" width="36" height="46" alt="" aria-hidden="true"><img class="ico " src="../assets/flowers.png" width="48" height="40" alt="" aria-hidden="true"></div><span class="note">generated 2026-12-02 02:30 JST · 每周自动更新</span></footer>
+<ul>
+<li><strong>英文社区（reddit、hn、se、gh、英文 forum）</strong>需求颗粒度细，集中在浏览器扩展、Obsidian/VS Code 插件、Google Sheets 操作、macOS/Chrome 细节和本地优先/数据可迁移工具。reddit 偏个人工作流与“免费/不被锁定”，hn 偏平台/基础设施与开源替代（AI 迷你应用库、SSH、GPU、Audible、Linux 补丁），github issue 是具体官方功能请求。机会在“窄而明确的扩展/插件”，但要注意官方可能实现、付费意愿多为 2–3。</li>
+<li><strong>日文社区（qiita）</strong>样本少，但方向偏专业办公与编辑器增强：Excel 工作簿内部结构解析、elecxzy 快捷键速查、剪贴板方向键导航。机会是面向日本办公场景的表格审计/重构工具和小众编辑器增强；风险是样本少、付费意愿 1–3，需先验证受众规模。</li>
+<li><strong>中文社区（v2ex、appinn）</strong>更偏 Windows 本地工具、移动端本地化与生活服务：C 盘清理、微信群孩子照片归档、外卖发票汇总、语音输入、Windows 轻量 xlsx、微信读书 EPUB 排版、Steam 排序、安卓手势、To Do 停用替代、父母打卡提现。机会在“本地平台集成 + 怕麻烦/怕误删”的安全型工具，部分场景付费意愿可达 3–4（C 盘、孩子照片、小企业琐事）；但本地平台接口不稳定、合规与维护成本要提前算。</li>
+</ul></div></details><details class="fold"><summary>往期存档</summary><div class="detail archive"><a href="2026-11-29.html">2026-11-29</a><a href="2026-11-28.html">2026-11-28</a><a href="2026-11-27.html">2026-11-27</a><a href="2026-11-26.html">2026-11-26</a><a href="2026-11-25.html">2026-11-25</a><a href="2026-11-24.html">2026-11-24</a><a href="2026-11-23.html">2026-11-23</a><a href="2026-11-22.html">2026-11-22</a><a href="2026-11-21.html">2026-11-21</a><a href="2026-11-20.html">2026-11-20</a><a href="2026-11-19.html">2026-11-19</a><a href="2026-11-18.html">2026-11-18</a><a href="2026-11-17.html">2026-11-17</a><a href="2026-11-16.html">2026-11-16</a><a href="2026-11-15.html">2026-11-15</a><a href="2026-11-14.html">2026-11-14</a><a href="2026-11-13.html">2026-11-13</a><a href="2026-11-12.html">2026-11-12</a><a href="2026-11-11.html">2026-11-11</a><a href="2026-11-10.html">2026-11-10</a><a href="2026-11-09.html">2026-11-09</a><a href="2026-11-08.html">2026-11-08</a><a href="2026-11-07.html">2026-11-07</a><a href="2026-11-06.html">2026-11-06</a><a href="2026-11-05.html">2026-11-05</a><a href="2026-11-04.html">2026-11-04</a><a href="2026-11-03.html">2026-11-03</a><a href="2026-11-02.html">2026-11-02</a><a href="../index.html">最新版</a></div></details>
+  <footer><div class="yard"><img class="ico " src="../assets/flowers.png" width="48" height="40" alt="" aria-hidden="true"><img class="ico " src="../assets/hen.png" width="34" height="34" alt="" aria-hidden="true"><img class="ico " src="../assets/hay.png" width="44" height="46" alt="" aria-hidden="true"><img class="ico " src="../assets/hen2.png" width="34" height="34" alt="" aria-hidden="true"><img class="ico " src="../assets/barrel.png" width="36" height="46" alt="" aria-hidden="true"><img class="ico " src="../assets/flowers.png" width="48" height="40" alt="" aria-hidden="true"></div><span class="note">generated 2026-12-02 02:52 JST · 每周自动更新</span></footer>
 </div>
 <script>
 (() => {
