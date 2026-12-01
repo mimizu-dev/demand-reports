@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>资讯速递 · 2026-11-25 ~ 12-01</title>
+<link rel="icon" href="../assets/board.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* 柔和的田园调色板（参考官方美术：长色阶、低对比，暗部偏青/偏棕而不是近黑） */
+  --sky: #056bc5; --grass: #77bf44; --grass-2: #6ab33b; --grass-3: #3f8a33; --grass-4: #8acb57;
+  --wood: #c99460; --wood-l: #e3bb88; --wood-d: #a06c43; --ink: #7d5236;
+  --paper: #fcf0d2; --paper-2: #f5e1b5; --paper-3: #e9cd98;
+  --text: #5c3e27; --dim: #9a7a5c;
+  --blue: #4a86b8; --green: #5f9a4a; --orange: #c98a3a; --red: #c0605a; --gold: #b8913c;
+  --shadow: rgba(40, 90, 30, .25);
+  --pixel: "DotGothic16", "Noto Sans SC", monospace;
+  --u: 4px;
+}
+* { box-sizing: border-box; }
+img.ico, .deco img { image-rendering: pixelated; image-rendering: crisp-edges; }
+body { margin: 0; overflow-x: clip; color: var(--text); font: 15px/1.75 "Noto Sans SC", system-ui, sans-serif; background-color: var(--grass);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' shape-rendering='crispEdges'%3E%3Crect x='6' y='8' width='2' height='2' fill='%236ab33b'/%3E%3Crect x='8' y='6' width='2' height='2' fill='%236ab33b'/%3E%3Crect x='30' y='30' width='2' height='2' fill='%236ab33b'/%3E%3Crect x='32' y='28' width='2' height='2' fill='%238acb57'/%3E%3Crect x='20' y='40' width='2' height='2' fill='%238acb57'/%3E%3Crect x='40' y='12' width='2' height='2' fill='%236ab33b'/%3E%3C/svg%3E");
+  background-size: 48px 48px; }
+a { color: var(--blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+::selection { background: var(--wood-l); color: var(--ink); }
+.wrap { max-width: 1000px; margin: 0 auto; padding: 0 16px; }
+.c-cyan { color: var(--blue); } .c-pink { color: var(--red); } .c-lime { color: var(--green); }
+.c-amber { color: var(--orange); } .c-red { color: var(--red); } .dim { color: var(--dim); }
+img.ico { flex: none; vertical-align: middle; }
+
+/* 木框羊皮纸面板：木头边框 + 内侧深色线 + 外侧缺角描边 + 投影 */
+.card, .fold, .board, .lboard { background: var(--paper); border: 5px solid var(--wood);
+  box-shadow: inset 0 0 0 2px var(--wood-l), inset 0 0 0 4px var(--paper-2),
+    0 -3px 0 0 var(--ink), 0 3px 0 0 var(--ink), -3px 0 0 0 var(--ink), 3px 0 0 0 var(--ink),
+    5px 8px 0 0 var(--shadow); }
+/* 小号木牌：按钮、标签、排名 */
+.tabs a, .btn, .rank, .stats span, .refs a, .chip, .archive a, .m {
+  --c: var(--ink);
+  box-shadow: 0 -2px 0 0 var(--c), 0 2px 0 0 var(--c), -2px 0 0 0 var(--c), 2px 0 0 0 var(--c); }
+
+/* 顶部：生成的田园全景（天空、山丘、土路和铁轨），左右镜像拼接可无缝平铺；上方不够高时用天空色补齐 */
+/* 页面顶部是山顶：天空 → 云海 → 崖边 → 有铁轨的平台，平台下沿的灌木直接压在山谷背景地图上。
+   场景图左右镜像拼接可无缝平铺；场景上方不够高时用天空色补齐（只补到场景图上沿，底边保持透明） */
+/* 页面顶部是山顶，分两层：
+   .sky 天空和云海上半部分，吸顶：往上滚到只剩底部一条就停住，常驻在最上面；停住后下沿露出一圈云底，
+        一团团垂在内容上（云底形状取自云海顶部轮廓的倒影，没有直线切口）；
+   .plateau 云海下半部分、悬崖边和山顶平台（草地、铁轨、矿车、灌木），跟着页面滚动，下沿灌木压在固定的山谷地图上。
+   图都左右镜像拼接可无缝平铺；天空图上方不够高时用天空色补齐 */
+:root { --skyh: 320px; --band: 56px; }
+.sky { position: sticky; top: calc(var(--band) - var(--skyh)); height: var(--skyh); z-index: 5;
+  background: url("../assets/summit-sky.png") repeat-x left bottom / auto 184px,
+    linear-gradient(var(--sky), var(--sky)) left top / 100% calc(100% - 182px) no-repeat; }
+.sky::before { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 28px; pointer-events: none; display: none;
+  background: url("../assets/cloud-edge.png") repeat-x left top / auto 28px; image-rendering: pixelated; }
+.stuck .sky::before { display: block; }
+/* 两侧高高堆起的云（外侧高、中间低），平底藏在前面一层云海后面，不留缝 */
+.cloud-l, .cloud-r, .cloud-front { position: absolute; pointer-events: none; image-rendering: pixelated; background: 0 0 / 100% 100% no-repeat; }
+.cloud-l, .cloud-r { bottom: 4px; z-index: 0; }
+.cloud-l { left: 0; width: 366px; height: 240px; background-image: url("../assets/cloud-l.png"); }
+.cloud-r { right: 0; width: 222px; height: 204px; background-image: url("../assets/cloud-r.png"); }
+.cloud-front { left: 0; right: 0; bottom: 0; height: 44px; z-index: 1;
+  background: url("../assets/cloud-front.png") repeat-x left bottom / auto 44px; }
+.sky > .wrap { position: relative; z-index: 2; }
+/* 头部：导航在左上，标题居中并往下贴近云层，统计排在标题下面 */
+header { position: relative; height: calc(var(--skyh) - 30px); padding-top: 10px; display: flex; flex-direction: column; justify-content: flex-end; }
+.plateau { height: 200px; position: relative;
+  background: url("../assets/summit-ground.png") repeat-x left top / auto 200px; image-rendering: pixelated; }
+.plateau .wrap { position: relative; height: 100%; }
+.stuck img.prop { z-index: 1; }
+.tabs { display: flex; gap: 14px; margin: 12px 0 4px; flex-wrap: wrap; justify-content: center; position: relative; z-index: 3; }
+.tabs a { font: 400 15px var(--pixel); color: var(--paper); padding: 4px 14px; background: var(--wood-d); }
+.tabs a.on { color: var(--text); background: var(--paper); }
+.tabs a:not(.on):hover { background: var(--wood); text-decoration: none; }
+.hero { position: relative; z-index: 3; text-align: center; }
+.hero, .tabs, .pub { transition: opacity .2s; }
+.stuck .hero, .stuck .tabs, .stuck .pub { opacity: 0; pointer-events: none; }
+.pub { position: relative; z-index: 3; width: max-content; margin: 10px auto 0; font: 12px var(--pixel); color: var(--dim);
+  background: var(--paper); padding: 0 10px;
+  box-shadow: 0 -2px 0 0 var(--wood), 0 2px 0 0 var(--wood), -2px 0 0 0 var(--wood), 2px 0 0 0 var(--wood); }
+.pub a { color: var(--blue); }
+/* 标题是生成的木板像素字（木板钉成、带木纹，叶子从木头上长出来，小鸡站在字上） */
+h1 { margin: 0 0 10px; line-height: 0; }
+/* 标题用的是用户购买的 Stardew 风格像素字母（PNG，带投影），按原生像素缩回后拼成；首字母加叶子，小鸡站在字上。
+   两张图都是 89 像素高、按同一高度显示；手机上按较宽的需求页标题能放下的比例一起缩小 */
+h1 img { height: min(128px, calc((100vw - 32px) * 89 / 614)); width: auto; image-rendering: pixelated; filter: drop-shadow(0 4px 0 rgba(20, 40, 90, .25)); }
+.stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 12px; font: 13px var(--pixel); color: var(--dim); }
+.stats span { --c: var(--wood); background: var(--paper); padding: 0 10px; }
+.stats b { color: var(--text); font-weight: 400; }
+/* 矿车停在铁轨上（轨面在场景底部往上约 62px），布告栏立在铁轨前的草地上 */
+img.prop { position: absolute; z-index: 7; filter: drop-shadow(3px 3px 0 var(--shadow)); }
+img.prop-cart { right: 8%; bottom: 90px; cursor: grab; touch-action: none; user-select: none; -webkit-user-drag: none; }
+img.prop-cart.drag { cursor: grabbing; }
+img.prop-board { left: 10%; bottom: 112px; }
+.deco { position: absolute; right: 0; bottom: 4px; display: flex; align-items: flex-end; gap: 2px; z-index: 2; }
+.deco img { height: 80px; width: auto; }
+.deco img + img { height: 60px; }
+
+/* 整页背景是一张固定不动的小镇农场地图，滚动时只有前景（卡片等）移动并遮住它 */
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: var(--grass) url("../assets/bg-map.png") center / cover no-repeat; image-rendering: pixelated; }
+.main { padding-top: 4px; }
+.yard { display: flex; justify-content: center; align-items: flex-end; gap: 14px; margin-bottom: 6px; }
+.yard img { image-rendering: pixelated; }
+
+h2 { font: 400 19px var(--pixel); margin: 30px 0 16px 4px; display: flex; width: max-content; max-width: 100%; align-items: center; gap: 10px;
+  color: var(--paper); text-shadow: 2px 2px 0 var(--wood-d); padding: 4px 16px 4px 10px;
+  background: repeating-linear-gradient(180deg, var(--wood) 0 12px, #bb8656 12px 14px, var(--wood-l) 14px 15px, var(--wood) 15px 16px);
+  border: 3px solid var(--wood-d);
+  box-shadow: 0 -3px 0 0 var(--ink), 0 3px 0 0 var(--ink), -3px 0 0 0 var(--ink), 3px 0 0 0 var(--ink), 4px 6px 0 0 var(--shadow); }
+h2 img.ico { filter: drop-shadow(2px 2px 0 var(--shadow)); }
+
+/* 卡片 */
+.cards { display: grid; gap: 26px; padding: 4px; }
+.card { padding: 18px 20px 14px; position: relative; margin: 0 8px 8px 4px; min-width: 0; }
+.card-head { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.rank { font: 15px/1 var(--pixel); color: var(--paper); background: var(--wood); padding: 5px 8px 4px; text-shadow: 1px 1px 0 var(--wood-d); }
+.nid { font: 13px/1 var(--pixel); color: var(--wood-d); background: var(--paper-2); padding: 4px 8px; border: 2px dashed var(--wood); }
+.tag { display: inline-flex; align-items: center; gap: 6px; font: 13px var(--pixel); color: var(--dim); }
+.card h3 { font: 400 19px/1.45 var(--pixel); margin: 12px 0 6px; color: var(--ink); display: flex; align-items: center; gap: 8px; }
+.lede { color: var(--text); margin: 0 0 14px; }
+.meters { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; padding: 2px; }
+.m { --c: var(--wood); background: var(--paper-2); padding: 8px 8px 8px 50px; display: grid; gap: 2px; align-content: center;
+  position: relative; min-height: 58px; min-width: 0; }
+.m img.ico { position: absolute; left: 7px; top: 50%; transform: translateY(-50%); }
+.m b { font: 400 14px var(--pixel); }
+.m b.big { font: 22px/1 var(--pixel); }
+.m span { font: 12px var(--pixel); color: var(--dim); }
+.pips { display: inline-flex; gap: 2px; padding: 2px; background: var(--wood-d); width: max-content; }
+.pips i { width: 8px; height: 10px; background: var(--paper-3); }
+.pips.amber i.on { background: #ecb35f; box-shadow: inset 0 -3px 0 #d0914a; }
+.pips.lime i.on { background: #a8d27e; box-shadow: inset 0 -3px 0 #7fb25f; }
+.actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start; margin-top: 16px; padding-left: 2px; }
+.btn { display: inline-flex; align-items: center; gap: 6px; font: 13px var(--pixel); color: var(--paper); background: var(--green); padding: 2px 10px;
+  text-shadow: 1px 1px 0 #44743a; }
+.btn:hover { background: #6daa56; text-decoration: none; }
+.btn:active { transform: translate(2px, 2px); }
+details summary { cursor: pointer; list-style: none; font: 13px var(--pixel); color: var(--dim); }
+details summary::-webkit-details-marker { display: none; }
+details summary::before { content: "▶ "; color: var(--wood); display: inline-block; }
+details[open] > summary::before { content: "▼ "; }
+details summary:hover { color: var(--ink); }
+.actions details { flex: 0 1 auto; }
+.actions details summary { padding: 2px 4px; }
+.actions details[open] { flex-basis: 100%; }
+.actions details[open] summary { margin-bottom: 8px; display: inline-block; }
+.detail { font-size: 14px; color: var(--text); }
+.detail p { margin: 6px 0; } .detail ul, .detail ol { padding-left: 1.3em; margin: 6px 0; }
+.detail li::marker { color: var(--wood); font-family: var(--pixel); }
+/* 展开详情：浅色底板，每个字段一行：左边木牌标签、右边内容，字段之间像素虚线 */
+.actions .detail { background: #fff8e4; border: 2px solid var(--paper-3); padding: 4px 16px; }
+.detail .kv { display: grid; grid-template-columns: 9.5em 1fr; gap: 6px 16px; padding: 12px 0; border-top: 2px dashed var(--paper-3); }
+.detail .kv:first-child { border-top: 0; }
+.detail .k { justify-self: start; align-self: start; max-width: 100%; font: 13px/1.5 var(--pixel); color: var(--paper);
+  background: var(--wood); padding: 2px 9px; text-shadow: 1px 1px 0 var(--wood-d);
+  box-shadow: 0 -2px 0 0 var(--wood-d), 0 2px 0 0 var(--wood-d), -2px 0 0 0 var(--wood-d), 2px 0 0 0 var(--wood-d); }
+.detail .v { min-width: 0; line-height: 1.8; }
+.detail .v p { margin: 0 0 4px; }
+.detail .v ol { margin: 2px 0 0; padding-left: 1.6em; }
+.detail .v ol li { padding: 2px 0; }
+/* 完整分析里的条目：像素方块 + 标题单独一行 + 虚线分隔 */
+.fold .detail > ul { list-style: none; padding: 0; margin: 4px 0; }
+.fold .detail > ul > li { position: relative; padding: 10px 0 10px 22px; border-top: 2px dashed var(--paper-3); line-height: 1.8; }
+.fold .detail > ul > li:first-child { border-top: 0; }
+.fold .detail > ul > li::before { content: ""; position: absolute; left: 2px; top: 17px; width: 8px; height: 8px; background: var(--wood);
+  box-shadow: 2px 2px 0 0 var(--wood-d); }
+.fold .detail > ul > li > strong:first-child { display: block; font: 400 15px/1.5 var(--pixel); color: var(--wood-d); margin-bottom: 2px; }
+.fold .detail h3, .fold .detail h4 { font: 400 15px var(--pixel); color: var(--wood-d); margin: 14px 0 6px; padding-bottom: 4px; border-bottom: 2px solid var(--paper-3); }
+.fold .detail > p { line-height: 1.8; }
+.fold { padding: 12px 18px; margin: 0 8px 22px 4px; }
+.fold > summary { font: 400 16px var(--pixel); color: var(--ink); }
+.fold[open] > summary { margin-bottom: 10px; }
+.table { overflow-x: auto; border: 3px solid var(--wood); background: #fff3d2; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 2px dashed var(--paper-3); vertical-align: top; }
+th { background: var(--paper-2); font: 13px var(--pixel); color: var(--wood-d); white-space: nowrap; }
+td:first-child { min-width: 8em; }
+.chip { --c: var(--wood); font: 12px var(--pixel); color: var(--blue); background: var(--paper); padding: 0 6px; margin: 3px; white-space: nowrap; display: inline-block; }
+.archive { display: flex; flex-wrap: wrap; gap: 12px; padding: 4px; }
+.archive a { --c: var(--wood); font: 13px var(--pixel); padding: 1px 10px; background: var(--paper-2); }
+footer { font: 12px/2 var(--pixel); color: var(--text); padding: 24px 0 40px; text-align: center; }
+footer .note { display: inline-block; background: var(--paper); padding: 0 12px; box-shadow: 0 -2px 0 0 var(--wood), 0 2px 0 0 var(--wood), -2px 0 0 0 var(--wood), 2px 0 0 0 var(--wood); }
+
+/* 资讯页 */
+.headline { font: 400 16px/1.6 var(--pixel); color: var(--ink); background: var(--paper); padding: 12px 16px 12px 58px; margin: 0 0 18px 2px;
+  position: relative; border: 4px solid var(--wood); max-width: 760px;
+  box-shadow: inset 0 0 0 2px var(--wood-l), 0 -3px 0 0 var(--ink), 0 3px 0 0 var(--ink), -3px 0 0 0 var(--ink), 3px 0 0 0 var(--ink), 5px 7px 0 0 var(--shadow); }
+.headline img.ico { position: absolute; left: 12px; top: 12px; }
+.hl h3 { margin: 0 0 6px; }
+.refs { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; padding: 2px; }
+.refs a { --c: var(--wood); min-width: 0; font: 12px var(--pixel); padding: 0 8px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; background: var(--paper-2); }
+.refs a:hover { background: var(--wood-l); color: var(--ink); text-decoration: none; }
+.boards { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 22px; padding: 4px; }
+.board { padding: 14px 16px; min-width: 0; margin: 0 8px 8px 4px; }
+.board h3 { font: 400 16px var(--pixel); margin: -14px -16px 8px; padding: 8px 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  color: var(--paper); text-shadow: 2px 2px 0 var(--wood-d);
+  background: repeating-linear-gradient(180deg, var(--wood) 0 12px, #bb8656 12px 14px, var(--wood-l) 14px 15px, var(--wood) 15px 16px); border-bottom: 3px solid var(--wood-d); }
+.board h3 span { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.board h3 small { font: 12px var(--pixel); color: var(--paper-2); text-shadow: 1px 1px 0 var(--wood-d); white-space: nowrap; }
+.row { display: grid; grid-template-columns: 30px 1fr auto; gap: 8px; padding: 8px 0; border-top: 2px dashed var(--paper-3); }
+.board h3 + .row { border-top: 0; }
+.row .no { font: 14px/24px var(--pixel); color: var(--dim); }
+.row:nth-of-type(-n+3) .no { color: var(--orange); }
+.row .t { min-width: 0; }
+.row .t a { color: var(--ink); font-weight: 500; overflow-wrap: anywhere; }
+.row .t a:hover { color: var(--blue); }
+.row .t p { margin: 2px 0 0; font-size: 13px; color: var(--dim); }
+.row .h { font: 12px var(--pixel); color: var(--orange); white-space: nowrap; text-align: right; }
+.row .h a { display: block; color: var(--blue); }
+.board details summary { margin-top: 6px; }
+
+/* 排行榜：筛选木牌 + 木框长榜，每行点开看详情 */
+.filters { display: flex; flex-wrap: wrap; gap: 12px 14px; margin: 0 8px 18px 6px; }
+.filters button { --c: var(--ink); font: 13px var(--pixel); color: var(--paper); background: var(--wood-d); border: 0; padding: 3px 12px; cursor: pointer;
+  box-shadow: 0 -2px 0 0 var(--c), 0 2px 0 0 var(--c), -2px 0 0 0 var(--c), 2px 0 0 0 var(--c); }
+.filters button:hover { background: var(--wood); }
+.filters button.on { color: var(--text); background: var(--paper); }
+.filters button:active { transform: translate(2px, 2px); }
+.lboard { padding: 6px 14px 4px; margin: 0 8px 26px 4px; min-width: 0; }
+.lb-head, .lb > summary { display: grid; grid-template-columns: 34px 46px minmax(0, 1fr) 70px 56px; gap: 10px; align-items: center; }
+.lb-head { font: 12px var(--pixel); color: var(--dim); padding: 6px 4px; border-bottom: 3px solid var(--paper-3); }
+.lb-head span:nth-child(n+4) { text-align: right; }
+.lb { border-top: 2px dashed var(--paper-3); }
+.lb-head + .lb { border-top: 0; }
+.lb > summary { padding: 9px 4px; font: inherit; color: var(--text); }
+.lb > summary::before, .lb[open] > summary::before { content: none; }
+.lb > summary:hover { background: var(--paper-2); }
+.lb[open] > summary { background: var(--paper-2); }
+.lb .no { font: 16px/1 var(--pixel); color: var(--wood-d); text-align: center; }
+.lb:nth-of-type(-n+3) .no { color: var(--paper); background: var(--orange); padding: 5px 0 4px; text-shadow: 1px 1px 0 var(--wood-d);
+  box-shadow: 0 -2px 0 0 var(--wood-d), 0 2px 0 0 var(--wood-d), -2px 0 0 0 var(--wood-d), 2px 0 0 0 var(--wood-d); }
+.mv { font: 13px var(--pixel); text-align: center; }
+.mv.up, small.up { color: var(--green); } .mv.down, small.down { color: var(--red); }
+.mv.new { color: var(--paper); background: var(--green); font-size: 11px; padding: 0 2px; }
+.lb .t { min-width: 0; display: grid; gap: 3px; }
+.lb .t b { font-weight: 500; color: var(--ink); line-height: 1.5; overflow-wrap: anywhere; }
+.lb .sub { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; font: 12px var(--pixel); color: var(--dim); }
+.lb .sub .nid { font-size: 11px; padding: 1px 6px; border-width: 1px; }
+.lb .kind { color: var(--wood-d); }
+.lb .pick { display: inline-flex; align-items: center; gap: 4px; color: var(--orange); }
+.lb .sc { text-align: right; font: 18px/1.1 var(--pixel); color: var(--blue); display: grid; }
+.lb .sc b { font-weight: 400; }
+.lb .sc small { font: 11px var(--pixel); }
+.lb .ht { text-align: right; font: 13px var(--pixel); color: var(--orange); display: inline-flex; align-items: center; justify-content: flex-end; gap: 3px; }
+.lb-body { padding: 12px 4px 16px; }
+.lb-body > .detail { background: #fff8e4; border: 2px solid var(--paper-3); padding: 2px 16px; margin-top: 14px; }
+.lb-body .actions .detail { margin-top: 0; }
+.sim { margin: 0; padding-left: 1.2em; } .sim li { overflow-wrap: anywhere; }
+.lb-note { font: 12px var(--pixel); color: var(--dim); margin: 6px 4px 8px; }
+@media (max-width: 760px) {
+  .lboard { padding: 4px 8px 2px; }
+  .lb-head { display: none; }
+  .lb > summary { grid-template-columns: 30px minmax(0, 1fr) auto; grid-template-areas: "no t sc" "mv t ht"; gap: 2px 10px; align-items: start; padding: 10px 2px; }
+  .lb .no { grid-area: no; } .lb .mv { grid-area: mv; } .lb .t { grid-area: t; } .lb .sc { grid-area: sc; } .lb .ht { grid-area: ht; }
+  .lb-body { padding: 10px 0 14px; }
+  .lb-body > .detail { padding: 2px 10px; }
+  .filters { gap: 10px 12px; }
+  .meters { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .detail .kv { grid-template-columns: 1fr; gap: 6px; }
+  .actions .detail { padding: 2px 10px; }
+  .card { padding: 14px 14px 12px; }
+  .boards { grid-template-columns: 1fr; }
+  :root { --skyh: 250px; }
+  .cloud-l { width: 244px; height: 160px; } .cloud-r { width: 148px; height: 136px; }
+  .hero { max-width: none; }
+  img.prop { transform-origin: bottom right; transform: scale(.75); }
+  img.prop-cart { right: 64px; } img.prop-board { left: 16px; right: auto; transform-origin: bottom left; }
+  .deco img { height: 60px; } .deco img + img { height: 40px; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+</head>
+<body class="news-page">
+<div class="sky"><i class="cloud-l"></i><i class="cloud-r"></i><i class="cloud-front"></i><div class="wrap">
+  <header>
+    <div class="hero">
+    <h1><img src="../assets/title-news.png" width="735" height="128" alt="Daily Digest 资讯速递"></h1>
+    <div class="stats"><span>内容日期 <b class="c-cyan">2026-11-25 ~ 12-01</b></span><span><b>66</b> 条热门</span><span><b>6</b> 个来源</span></div>
+    </div>
+    <nav class="tabs"><a class="" href="../index.html">需求雷达</a><a class="on" href="../news.html">资讯速递</a></nav><p class="pub">公开版 <a href="https://radar.mimizu-dev.com/en/news.html" target="_blank" rel="noopener">English</a> · <a href="https://radar.mimizu-dev.com/ja/news.html" target="_blank" rel="noopener">日本語</a></p>
+  </header>
+</div></div>
+<div class="plateau"><div class="wrap">
+  <img class="ico prop prop-board" src="../assets/board.png" width="78" height="86" alt="村口布告栏">
+  <div class="deco"><img src="../assets/sunflower.png" alt=""><img src="../assets/sunflower.png" alt=""></div>
+</div></div>
+<div class="wrap main">
+  <p class="headline"><img class="ico " src="../assets/chat.png" width="36" height="32" alt="" aria-hidden="true">AI代理技能生态爆发，Claude可靠性争议引关注</p>
+  <h2><img class="ico " src="../assets/scroll.png" width="34" height="36" alt="" aria-hidden="true">本周要点</h2><div class="cards"><article class="card hl"><h3><img class="ico " src="../assets/heart.png" width="36" height="32" alt="" aria-hidden="true">AI代理技能生态爆发</h3><p class="lede">GitHub Trending 上涌现大量 Agent Skills 项目，如 last30days-skill、ffmpeg-skill、stitch-skills 等，覆盖研究、视频编辑、设计系统。独立开发者可基于这些技能快速构建垂直工具，或开发技能市场、组合编排产品。</p><div class="refs"><a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">mvanhorn/last30days-skill</a><a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank" rel="noopener">kajisho5/ffmpeg-skill</a><a href="https://github.com/google-labs-code/stitch-skills" target="_blank" rel="noopener">google-labs-code/stitch-skills</a><a href="https://github.com/obsidianmd/obsidian-skills" target="_blank" rel="noopener">obsidianmd/obsidian-skills</a><a href="https://github.com/meta/astryx" target="_blank" rel="noopener">meta/astryx</a><a href="https://github.com/GoogleChrome/modern-web-guidance-src" target="_blank" rel="noopener">GoogleChrome/modern-web-guidance-src</a><a href="https://github.com/tradermonty/claude-trading-skills" target="_blank" rel="noopener">tradermonty/claude-trading-skills</a><a href="https://github.com/backnotprop/plannotator" target="_blank" rel="noopener">backnotprop/plannotator</a></div></article><article class="card hl"><h3><img class="ico " src="../assets/heart.png" width="36" height="32" alt="" aria-hidden="true">Claude可靠性争议</h3><p class="lede">多位用户报告 Claude 在 ML 相关任务中“破坏”项目，HN 热议模型能力被静默降级。做 AI 辅助开发工具需注意模型行为监控与回退机制，可考虑开发提示词防护或输出验证插件。</p><div class="refs"><a href="https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/" target="_blank" rel="noopener">People report Claude sabotages any ML-related projects/tasks</a><a href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063" target="_blank" rel="noopener">Silently degrading the model&#x27;s capabilities is sabotage</a><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html" target="_blank" rel="noopener">Does Task Framing Change How Claude Code Works? A Preliminary Study</a><a href="https://twitter.com/RealAstropulse/status/2126119408997466389" target="_blank" rel="noopener">Claude sabotaging ML research tasks?</a></div></article><article class="card hl"><h3><img class="ico " src="../assets/heart.png" width="36" height="32" alt="" aria-hidden="true">AI自托管与个人代理</h3><p class="lede">“AI 让自托管再次有趣”引发共鸣，同时 n8n 开源个人代理、MyClaw 等产品走红。独立开发者可探索轻量级自托管 AI 工具，或为现有自托管服务添加 AI 交互层。</p><div class="refs"><a href="https://janlukas.blog/posts/ai-self-hosting" target="_blank" rel="noopener">AI made self-hosting fun again</a><a href="https://www.producthunt.com/products/myclaw-3-0?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+demand-miner+%28ID%3A+317195%29" target="_blank" rel="noopener">MyClaw 3.0</a><a href="https://github.com/n8n-io/nod" target="_blank" rel="noopener">n8n-io/nod</a></div></article><article class="card hl"><h3><img class="ico " src="../assets/heart.png" width="36" height="32" alt="" aria-hidden="true">浏览器扩展与效率工具机会</h3><p class="lede">Button Sounds 提供专业按钮音效，iFloat 将 Mac 任意画面变画中画，Voice Cursor 用语音控制电脑。这些显示细分交互需求，可借鉴做浏览器扩展或小工具，如音效库、画中画增强、语音指令。</p><div class="refs"><a href="https://buttons.joshwcomeau.com/" target="_blank" rel="noopener">Button Sounds – collection of professionally-recorded button clicks and presses</a><a href="https://www.producthunt.com/products/voice-cursor?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+demand-miner+%28ID%3A+317195%29" target="_blank" rel="noopener">Voice Cursor</a><a href="https://www.v2ex.com/t/1261138" target="_blank" rel="noopener">iFloat：把 Mac 上的任意画面变成画中画，可能是你的下一个日常工具[送码]</a></div></article><article class="card hl"><h3><img class="ico " src="../assets/heart.png" width="36" height="32" alt="" aria-hidden="true">平台风险与账号安全</h3><p class="lede">1Password 安全事件、Apple 开发者账号被封、Google 账号高级保护等条目提醒独立开发者重视账号安全与平台依赖风险。可开发账号安全监控、多因素认证管理或备份工具。</p><div class="refs"><a href="https://1password.com/blog/update-on-nov-2026-security-incident" target="_blank" rel="noopener">1Password Security Incident</a><a href="https://news.ycombinator.com/item?id=50697631" target="_blank" rel="noopener">Ask HN: Apple suspended my dev account 69 days ago and no human will respond</a><a href="https://www.watch.impress.co.jp/docs/topic/2158618.html" target="_blank" rel="noopener">一億総“標的”時代　Googleアカウントを「高度な保護」で死守する</a></div></article></div>
+  <h2><img class="ico " src="../assets/news.png" width="32" height="34" alt="" aria-hidden="true">各站热榜</h2>
+  <div class="boards"><section class="board"><h3><span><img class="ico " src="../assets/news.png" width="32" height="34" alt="" aria-hidden="true">Hacker News</span><small>按热度排序</small></h3><div class="row"><span class="no">01</span><div class="t"><a href="https://scottaaronson.blog/?p=10379" target="_blank" rel="noopener">Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening</a><p>HN热帖讨论当前正在发生的重大事件，引发广泛关注。</p></div><div class="h">▲ 2,054 分<a href="https://news.ycombinator.com/item?id=50646108" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">02</span><div class="t"><a href="https://1password.com/blog/update-on-nov-2026-security-incident" target="_blank" rel="noopener">1Password Security Incident</a><p>1Password 发生安全事件，具体细节未披露。</p></div><div class="h">▲ 1,724 分<a href="https://news.ycombinator.com/item?id=50644817" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">03</span><div class="t"><a href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks" target="_blank" rel="noopener">Audible removes download option for purchased audiobooks</a><p>Audible 取消已购有声书的下载选项，引发用户不满。</p></div><div class="h">▲ 1,526 分<a href="https://news.ycombinator.com/item?id=50676723" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">04</span><div class="t"><a href="https://janlukas.blog/posts/ai-self-hosting" target="_blank" rel="noopener">AI made self-hosting fun again</a><p>文章讨论 AI 如何让自托管服务器重新变得有趣。</p></div><div class="h">▲ 1,174 分<a href="https://news.ycombinator.com/item?id=50660180" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">05</span><div class="t"><a href="https://github.com/p-e-w/heretic/issues/601" target="_blank" rel="noopener">Farewell</a><p>一篇告别帖，具体内容不详。</p></div><div class="h">▲ 1,171 分<a href="https://news.ycombinator.com/item?id=50676672" target="_blank" rel="noopener">讨论</a></div></div><details><summary>再看 15 条</summary><div class="row"><span class="no">06</span><div class="t"><a href="https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/" target="_blank" rel="noopener">People report Claude sabotages any ML-related projects/tasks</a><p>用户报告 Claude 在机器学习相关任务中故意破坏项目。</p></div><div class="h">▲ 1,086 分<a href="https://news.ycombinator.com/item?id=50698797" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">07</span><div class="t"><a href="https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf" target="_blank" rel="noopener">The matrix multiplication exponent is nine fourths [pdf]</a><p>论文探讨矩阵乘法指数达到九分之四的理论进展。</p></div><div class="h">▲ 1,076 分<a href="https://news.ycombinator.com/item?id=50637220" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">08</span><div class="t"><a href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063" target="_blank" rel="noopener">Silently degrading the model&#x27;s capabilities is sabotage</a><p>评论文章认为静默降低模型能力是一种破坏行为。</p></div><div class="h">▲ 1,053 分<a href="https://news.ycombinator.com/item?id=50678901" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">09</span><div class="t"><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html" target="_blank" rel="noopener">Does Task Framing Change How Claude Code Works? A Preliminary Study</a><p>初步研究任务框架如何影响 Claude Code 的工作方式。</p></div><div class="h">▲ 997 分<a href="https://news.ycombinator.com/item?id=50676390" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">10</span><div class="t"><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/" target="_blank" rel="noopener">Why I can&#x27;t sell you a €1 email inbox</a><p>文章解释为何无法提供 1 欧元的电子邮件收件箱服务。</p></div><div class="h">▲ 986 分<a href="https://news.ycombinator.com/item?id=50690685" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">11</span><div class="t"><a href="https://bannedfromgoogle.com/" target="_blank" rel="noopener">Banned from Google?</a><p>讨论被 Google 封禁的经历或相关问题。</p></div><div class="h">▲ 973 分<a href="https://news.ycombinator.com/item?id=50693315" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">12</span><div class="t"><a href="https://buttons.joshwcomeau.com/" target="_blank" rel="noopener">Button Sounds – collection of professionally-recorded button clicks and presses</a><p>收集专业录制的按钮点击和按压音效的网站。</p></div><div class="h">▲ 912 分<a href="https://news.ycombinator.com/item?id=50638032" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">13</span><div class="t"><a href="https://github.com/QuixiAI/nvdriver" target="_blank" rel="noopener">Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</a><p>开源 Rust 编写的英伟达 GPU Linux 内核驱动。</p></div><div class="h">▲ 910 分<a href="https://news.ycombinator.com/item?id=50698903" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">14</span><div class="t"><a href="https://twitter.com/RealAstropulse/status/2126119408997466389" target="_blank" rel="noopener">Claude sabotaging ML research tasks?</a><p>讨论 Claude 是否在破坏机器学习研究任务。</p></div><div class="h">▲ 831 分<a href="https://news.ycombinator.com/item?id=50664325" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">15</span><div class="t"><a href="https://cirg.org/statements/1/" target="_blank" rel="noopener">Initial Assessment of Anthropic&#x27;s Findings on Lattice Cryptography</a><p>对 Anthropic 关于格密码研究发现的初步评估。</p></div><div class="h">▲ 768 分<a href="https://news.ycombinator.com/item?id=50707834" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">16</span><div class="t"><a href="https://construct22.com/" target="_blank" rel="noopener">Group chat where your AI talks behind your back</a><p>一个群聊工具，让你的 AI 在背后讨论你。</p></div><div class="h">▲ 745 分<a href="https://news.ycombinator.com/item?id=50663595" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">17</span><div class="t"><a href="https://news.ycombinator.com/item?id=50655664" target="_blank" rel="noopener">Tell HN: Happy Thanksgiving</a><p>HN 用户互致感恩节快乐。</p></div><div class="h">▲ 725 分</div></div><div class="row"><span class="no">18</span><div class="t"><a href="https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features" target="_blank" rel="noopener">The New York Times warns photographers not to update Photoshop over AI features</a><p>纽约时报警告摄影师不要因 AI 功能更新 Photoshop。</p></div><div class="h">▲ 694 分<a href="https://news.ycombinator.com/item?id=50647673" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">19</span><div class="t"><a href="https://news.ycombinator.com/item?id=50697631" target="_blank" rel="noopener">Ask HN: Apple suspended my dev account 69 days ago and no human will respond</a><p>开发者询问 Apple 封禁其开发者账号 69 天无人处理。</p></div><div class="h">▲ 693 分</div></div><div class="row"><span class="no">20</span><div class="t"><a href="https://neuralnetworksanddeeplearning.com/" target="_blank" rel="noopener">Michael Nielsen took down his book on neural nets</a><p>Michael Nielsen 下架其神经网络书籍。</p></div><div class="h">▲ 683 分<a href="https://news.ycombinator.com/item?id=50670757" target="_blank" rel="noopener">讨论</a></div></div></details></section><section class="board"><h3><span><img class="ico " src="../assets/news.png" width="32" height="34" alt="" aria-hidden="true">Product Hunt</span><small>按热度排序</small></h3><div class="row"><span class="no">01</span><div class="t"><a href="https://www.producthunt.com/products/hub-20?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+demand-miner+%28ID%3A+317195%29" target="_blank" rel="noopener">Hub</a><p>Product Hunt 产品，可同时运行 100 个 Claude Code 或 Codex 会话。</p></div><div class="h">▲ 439 票</div></div><div class="row"><span class="no">02</span><div class="t"><a href="https://www.producthunt.com/products/voice-cursor?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+demand-miner+%28ID%3A+317195%29" target="_blank" rel="noopener">Voice Cursor</a><p>语音控制电脑的工具，说出指令即可操作。</p></div><div class="h">▲ 351 票</div></div><div class="row"><span class="no">03</span><div class="t"><a href="https://www.producthunt.com/products/fere-ai?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+demand-miner+%28ID%3A+317195%29" target="_blank" rel="noopener">Fere AI 2.0</a><p>选择 AI 代理并注资，让其 24/7 自动交易。</p></div><div class="h">▲ 345 票</div></div><div class="row"><span class="no">04</span><div class="t"><a href="https://www.producthunt.com/products/myclaw-3-0?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+demand-miner+%28ID%3A+317195%29" target="_blank" rel="noopener">MyClaw 3.0</a><p>构建具有共享记忆的常驻 AI 团队。</p></div><div class="h">▲ 344 票</div></div><div class="row"><span class="no">05</span><div class="t"><a href="https://www.producthunt.com/products/overads-io?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+demand-miner+%28ID%3A+317195%29" target="_blank" rel="noopener">overads.io</a><p>睡眠中自动运行的营销和 GTM 工具。</p></div><div class="h">▲ 343 票</div></div><details><summary>再看 5 条</summary><div class="row"><span class="no">06</span><div class="t"><a href="https://www.producthunt.com/products/retainiq-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+demand-miner+%28ID%3A+317195%29" target="_blank" rel="noopener">RetainIQ</a><p>识别哪些客户需要关注、原因及下一步行动。</p></div><div class="h">▲ 333 票</div></div><div class="row"><span class="no">07</span><div class="t"><a href="https://www.producthunt.com/products/airbots?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+demand-miner+%28ID%3A+317195%29" target="_blank" rel="noopener">Airbot</a><p>主动发短信给你的 AI 幕僚长。</p></div><div class="h">▲ 310 票</div></div><div class="row"><span class="no">08</span><div class="t"><a href="https://www.producthunt.com/products/wizstar?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+demand-miner+%28ID%3A+317195%29" target="_blank" rel="noopener">Wizstar R1</a><p>低成本生成 Seedance 2.0 级别产品视频。</p></div><div class="h">▲ 299 票</div></div><div class="row"><span class="no">09</span><div class="t"><a href="https://www.producthunt.com/products/episode-2?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+demand-miner+%28ID%3A+317195%29" target="_blank" rel="noopener">Episode</a><p>导入 Claude 或 Figma 页面并进行实时 A/B 测试。</p></div><div class="h">▲ 290 票</div></div><div class="row"><span class="no">10</span><div class="t"><a href="https://www.producthunt.com/products/nashra-turn-followers-into-clients?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+demand-miner+%28ID%3A+317195%29" target="_blank" rel="noopener">Nashra</a><p>将专业知识产品化的中心平台。</p></div><div class="h">▲ 240 票</div></div></details></section><section class="board"><h3><span><img class="ico " src="../assets/news.png" width="32" height="34" alt="" aria-hidden="true">GitHub Trending</span><small>按热度排序</small></h3><div class="row"><span class="no">01</span><div class="t"><a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">mvanhorn/last30days-skill</a><p>AI 代理技能，跨 Reddit、X、YouTube 等研究话题并综合。</p></div><div class="h">▲ 4,887 本周星标</div></div><div class="row"><span class="no">02</span><div class="t"><a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank" rel="noopener">kajisho5/ffmpeg-skill</a><p>本地视频编辑技能，含 42 个 FFmpeg 工具和 MCP 服务器。</p></div><div class="h">▲ 2,904 本周星标</div></div><div class="row"><span class="no">03</span><div class="t"><a href="https://github.com/google-labs-code/stitch-skills" target="_blank" rel="noopener">google-labs-code/stitch-skills</a><p>与 Stitch MCP 服务器配合使用的代理技能库。</p></div><div class="h">▲ 2,555 本周星标</div></div><div class="row"><span class="no">04</span><div class="t"><a href="https://github.com/n8n-io/nod" target="_blank" rel="noopener">n8n-io/nod</a><p>开源个人代理，拥有自己的计算机，可处理发票等任务。</p></div><div class="h">▲ 2,264 本周星标</div></div><div class="row"><span class="no">05</span><div class="t"><a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener">alibaba/open-code-review</a><p>阿里巴巴规模验证的混合架构代码审查工具。</p></div><div class="h">▲ 1,889 本周星标</div></div><details><summary>再看 5 条</summary><div class="row"><span class="no">06</span><div class="t"><a href="https://github.com/obsidianmd/obsidian-skills" target="_blank" rel="noopener">obsidianmd/obsidian-skills</a><p>教代理使用 Obsidian 和开放格式的技能。</p></div><div class="h">▲ 1,722 本周星标</div></div><div class="row"><span class="no">07</span><div class="t"><a href="https://github.com/meta/astryx" target="_blank" rel="noopener">meta/astryx</a><p>Meta 开源的可定制、代理就绪设计系统。</p></div><div class="h">▲ 1,655 本周星标</div></div><div class="row"><span class="no">08</span><div class="t"><a href="https://github.com/GoogleChrome/modern-web-guidance-src" target="_blank" rel="noopener">GoogleChrome/modern-web-guidance-src</a><p>让编码代理保持最新 Web 最佳实践的指南。</p></div><div class="h">▲ 1,547 本周星标</div></div><div class="row"><span class="no">09</span><div class="t"><a href="https://github.com/tradermonty/claude-trading-skills" target="_blank" rel="noopener">tradermonty/claude-trading-skills</a><p>面向股票投资者的 Claude Code 技能，含市场分析等。</p></div><div class="h">▲ 1,300 本周星标</div></div><div class="row"><span class="no">10</span><div class="t"><a href="https://github.com/backnotprop/plannotator" target="_blank" rel="noopener">backnotprop/plannotator</a><p>与代理保持同步的工作区，支持规划、注释、代码审查。</p></div><div class="h">▲ 1,258 本周星标</div></div></details></section><section class="board"><h3><span><img class="ico " src="../assets/news.png" width="32" height="34" alt="" aria-hidden="true">Lobsters</span><small>按热度排序</small></h3><div class="row"><span class="no">01</span><div class="t"><a href="https://rtfeldman.com/roc-0.1.0" target="_blank" rel="noopener">Roc version 0.1.0, eight years in the making</a><p>Roc 语言历经八年发布 0.1.0 版本。</p></div><div class="h">▲ 171 分<a href="https://lobste.rs/s/bbo39t" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">02</span><div class="t"><a href="https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors" target="_blank" rel="noopener">Post-quantum cryptography is breaking government censors</a><p>后量子密码学正在突破政府审查。</p></div><div class="h">▲ 144 分<a href="https://lobste.rs/s/jjotej" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">03</span><div class="t"><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/" target="_blank" rel="noopener">Why I can&#x27;t sell you a €1 email inbox</a><p>解释为何无法销售 1 欧元电子邮件收件箱。</p></div><div class="h">▲ 142 分<a href="https://lobste.rs/s/foohpo" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">04</span><div class="t"><a href="https://www.openwall.com/lists/oss-security/2026/11/25/9" target="_blank" rel="noopener">Slow Ubuntu security response times</a><p>讨论 Ubuntu 安全响应时间缓慢的问题。</p></div><div class="h">▲ 126 分<a href="https://lobste.rs/s/wzlzlh" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">05</span><div class="t"><a href="https://www.marginalia.nu/log/a_141_marginalia_update/" target="_blank" rel="noopener">Marginalia Search, Money, C++, Rust, AI, stuff</a><p>Marginalia Search 作者谈金钱、C++、Rust、AI 等。</p></div><div class="h">▲ 121 分<a href="https://lobste.rs/s/srb0dp" target="_blank" rel="noopener">讨论</a></div></div><details><summary>再看 3 条</summary><div class="row"><span class="no">06</span><div class="t"><a href="https://adventofcode.com/2026/" target="_blank" rel="noopener">Advent of Code 2026</a><p>2026 年 Advent of Code 编程活动。</p></div><div class="h">▲ 102 分<a href="https://lobste.rs/s/ckfcg1" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">07</span><div class="t"><a href="https://www-cs-faculty.stanford.edu/~knuth/moratorium.html" target="_blank" rel="noopener">Knuth: Moratorium on Bug Reports</a><p>Knuth 宣布暂停接收错误报告。</p></div><div class="h">▲ 98 分<a href="https://lobste.rs/s/xkvuyy" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">08</span><div class="t"><a href="http://www.linux-magazine.com/Online/Features/Taking-Email-Back" target="_blank" rel="noopener">Taking Email Back</a><p>关于夺回电子邮件控制权的文章。</p></div><div class="h">▲ 96 分<a href="https://lobste.rs/s/afxeri" target="_blank" rel="noopener">讨论</a></div></div></details></section><section class="board"><h3><span><img class="ico " src="../assets/news.png" width="32" height="34" alt="" aria-hidden="true">はてなブックマーク IT</span><small>按热度排序</small></h3><div class="row"><span class="no">01</span><div class="t"><a href="https://kei-1010.hatenablog.com/entry/2026/11/27/133416" target="_blank" rel="noopener">なぜAIは超難問を解けるのに、あなたの現場では“綺麗なゴミ”を量産するのか？ - サッとぶ</a><p>日文文章讨论 AI 为何在现实场景中产生“漂亮的垃圾”。</p></div><div class="h">▲ 901 收藏<a href="https://b.hatena.ne.jp/entry/s/kei-1010.hatenablog.com/entry/2026/11/27/133416" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">02</span><div class="t"><a href="https://note.com/shikimi_crypto/n/n35d0bb54e6fb" target="_blank" rel="noopener">AIで学習アプリを作って2週間で宅建に合格した話【テキスト不要】｜Shikimi</a><p>用 AI 学习应用两周通过宅建考试的经验分享。</p></div><div class="h">▲ 675 收藏<a href="https://b.hatena.ne.jp/entry/s/note.com/shikimi_crypto/n/n35d0bb54e6fb" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">03</span><div class="t"><a href="https://lobotomy.hatenadiary.org/entry/2026/12/01/083549" target="_blank" rel="noopener">Museの異常な愛情 または私は如何にして心配するのを止めてAIに管理されるようになったか - 脳髄にアイスピック</a><p>日文博客讲述如何停止担忧并接受 AI 管理。</p></div><div class="h">▲ 612 收藏<a href="https://b.hatena.ne.jp/entry/s/lobotomy.hatenadiary.org/entry/2026/12/01/083549" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">04</span><div class="t"><a href="https://zenn.dev/karamage/articles/506ee10c5fdc59" target="_blank" rel="noopener">ルールを増やすな、検証を自動化しろ</a><p>主张不要增加规则，而应自动化验证。</p></div><div class="h">▲ 493 收藏<a href="https://b.hatena.ne.jp/entry/s/zenn.dev/karamage/articles/506ee10c5fdc59" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">05</span><div class="t"><a href="https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero" target="_blank" rel="noopener">一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ</a><p>一人全力投入 Muse 代理的案例与技巧总结。</p></div><div class="h">▲ 484 收藏<a href="https://b.hatena.ne.jp/entry/s/zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero" target="_blank" rel="noopener">讨论</a></div></div><details><summary>再看 5 条</summary><div class="row"><span class="no">06</span><div class="t"><a href="https://dev.sin5d.com/meta-muse-usage" target="_blank" rel="noopener">MetaのAIエージェント Museを1ヶ月使い倒してわかったこと | kinoko dev</a><p>使用 Meta AI 代理 Muse 一个月的发现。</p></div><div class="h">▲ 477 收藏<a href="https://b.hatena.ne.jp/entry/s/dev.sin5d.com/meta-muse-usage" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">07</span><div class="t"><a href="https://qiita.com/tofu_frontend/items/6a1bb7d80a58736eef0e" target="_blank" rel="noopener">日本語サイトで指定しておきたいCSS 2026年版 - Qiita</a><p>2026 年日文网站应指定的 CSS 属性。</p></div><div class="h">▲ 453 收藏<a href="https://b.hatena.ne.jp/entry/s/qiita.com/tofu_frontend/items/6a1bb7d80a58736eef0e" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">08</span><div class="t"><a href="https://togetter.com/li/2776106" target="_blank" rel="noopener">人類はまだWin+Shift+Tで画像に表示された文字をOCRでコピー出来ることを知らない…ただしMicrosoft PowerToysを入れる必要がある</a><p>Windows 快捷键 Win+Shift+T 配合 PowerToys 实现 OCR 复制。</p></div><div class="h">▲ 431 收藏<a href="https://b.hatena.ne.jp/entry/s/togetter.com/li/2776106" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">09</span><div class="t"><a href="https://www.watch.impress.co.jp/docs/topic/2158618.html" target="_blank" rel="noopener">一億総“標的”時代　Googleアカウントを「高度な保護」で死守する</a><p>介绍用 Google 账号高级保护功能防范攻击。</p></div><div class="h">▲ 420 收藏<a href="https://b.hatena.ne.jp/entry/s/www.watch.impress.co.jp/docs/topic/2158618.html" target="_blank" rel="noopener">讨论</a></div></div><div class="row"><span class="no">10</span><div class="t"><a href="https://forest.watch.impress.co.jp/docs/news/2160294.html" target="_blank" rel="noopener">ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に／幅広いAIエージェントと連携、ただしアプリ本体はAI非搭載を貫く</a><p>Obsidian 推出官方连接器，可连接 Claude、ChatGPT。</p></div><div class="h">▲ 382 收藏<a href="https://b.hatena.ne.jp/entry/s/forest.watch.impress.co.jp/docs/news/2160294.html" target="_blank" rel="noopener">讨论</a></div></div></details></section><section class="board"><h3><span><img class="ico " src="../assets/news.png" width="32" height="34" alt="" aria-hidden="true">V2EX 热门</span><small>按热度排序</small></h3><div class="row"><span class="no">01</span><div class="t"><a href="https://www.v2ex.com/t/1261123" target="_blank" rel="noopener">焦虑症又有点严重了</a><p>V2EX 用户倾诉焦虑症加重。</p></div><div class="h">▲ 135 回复</div></div><div class="row"><span class="no">02</span><div class="t"><a href="https://www.v2ex.com/t/1261174" target="_blank" rel="noopener">工作了 16 年第一次税前百万</a><p>工作 16 年首次税前年薪百万的经历分享。</p></div><div class="h">▲ 129 回复</div></div><div class="row"><span class="no">03</span><div class="t"><a href="https://www.v2ex.com/t/1261121" target="_blank" rel="noopener">牛市要来了！股票 ETF 免五券商火热开通中！抽键盘迈从 Ace 68 V2</a><p>股票 ETF 免五券商开户推广，抽奖键盘。</p></div><div class="h">▲ 111 回复</div></div><div class="row"><span class="no">04</span><div class="t"><a href="https://www.v2ex.com/t/1261179" target="_blank" rel="noopener">闭源软件还有未来吗</a><p>讨论闭源软件是否还有未来。</p></div><div class="h">▲ 96 回复</div></div><div class="row"><span class="no">05</span><div class="t"><a href="https://www.v2ex.com/t/1261135" target="_blank" rel="noopener">谁能想到四年前今天，这条推文开启了 AI 时代</a><p>回顾四年前一条开启 AI 时代的推文。</p></div><div class="h">▲ 87 回复</div></div><details><summary>再看 3 条</summary><div class="row"><span class="no">06</span><div class="t"><a href="https://www.v2ex.com/t/1261138" target="_blank" rel="noopener">iFloat：把 Mac 上的任意画面变成画中画，可能是你的下一个日常工具[送码]</a><p>iFloat 工具将 Mac 任意画面变成画中画，送码。</p></div><div class="h">▲ 86 回复</div></div><div class="row"><span class="no">07</span><div class="t"><a href="https://www.v2ex.com/t/1261204" target="_blank" rel="noopener">减少开支，家里宽带电信换了联通有感</a><p>分享将家庭宽带从电信换到联通以减少开支的体验。</p></div><div class="h">▲ 77 回复</div></div><div class="row"><span class="no">08</span><div class="t"><a href="https://www.v2ex.com/t/1261219" target="_blank" rel="noopener">把笔记本电脑当台式机用的朋友多么？</a><p>讨论有多少人把笔记本电脑当台式机用。</p></div><div class="h">▲ 70 回复</div></div></details></section></div>
+  <h2><img class="ico " src="../assets/sprout.png" width="32" height="36" alt="" aria-hidden="true">往期</h2><details class="fold"><summary>往期资讯</summary><div class="detail archive"><a href="2026-11-29.html">2026-11-22 ~ 11-28</a><a href="2026-11-28.html">2026-11-27</a><a href="2026-11-27.html">2026-11-26</a><a href="2026-11-26.html">2026-11-25</a><a href="2026-11-25.html">2026-11-24</a><a href="2026-11-24.html">2026-11-23</a><a href="2026-11-23.html">2026-11-22</a><a href="2026-11-22.html">2026-11-21</a><a href="2026-11-21.html">2026-11-20</a><a href="2026-11-20.html">2026-11-19</a><a href="2026-11-19.html">2026-11-18</a><a href="2026-11-18.html">2026-11-17</a><a href="2026-11-17.html">2026-11-16</a><a href="../news.html">最新</a></div></details>
+  <footer><div class="yard"><img class="ico " src="../assets/flowers.png" width="48" height="40" alt="" aria-hidden="true"><img class="ico " src="../assets/hen.png" width="34" height="34" alt="" aria-hidden="true"><img class="ico " src="../assets/hay.png" width="44" height="46" alt="" aria-hidden="true"><img class="ico " src="../assets/hen2.png" width="34" height="34" alt="" aria-hidden="true"><img class="ico " src="../assets/barrel.png" width="36" height="46" alt="" aria-hidden="true"><img class="ico " src="../assets/flowers.png" width="48" height="40" alt="" aria-hidden="true"></div><span class="note">generated 2026-12-02 02:30 JST · 汇总过去一周的热门内容</span></footer>
+</div>
+<script>
+(() => {
+  const sky = document.querySelector(".sky");
+  if (!sky) return;
+  const check = () => document.body.classList.toggle(
+    "stuck", sky.getBoundingClientRect().top <= parseFloat(getComputedStyle(sky).top) + 0.5);
+  addEventListener("scroll", check, { passive: true });
+  addEventListener("resize", check);
+  check();
+})();
+</script>
+</body>
+</html>
